@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mogul Group</title>
+<meta name="claude:search" content="Compact, sleek website for Mogul Group, a Montreal studio building personalized AI software. Dark page with soft drifting blurred light, words that blur in, a phone that rises with an AI notification typing itself, service chips that pop in, a live strip of tasks completing, the group's products and a three-step process, ending on a calm logo card. Like a cinematic product launch video.">
+<meta name="description" content="Mogul Group builds personalized AI software that replaces repetitive tasks and scales your business automatically.">
+<meta name="theme-color" content="#0a0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, premium, few words · IDEA a product launch film you can scroll · PICTURE phone rising with an AI notification
+   COLOUR near-black, soft grey/mint light, white · TYPE Inter Tight light/medium · LAYOUT compact, centred, glass */
+:root{--bg:#0a0b0c;--fg:#f4f5f5;--soft:#a3a8ab;--mute:#6d7276;--mint:#5ef2c8;--lime:#c6f66e;--teal:#14b8a6;--glass:rgba(255,255,255,.07);--gl:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 "Inter Tight",-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+.pill{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-size:14.5px;font-weight:500;transition:transform .2s,background .2s}
+.pill:hover{transform:translateY(-1px)}
+.p-w{background:linear-gradient(135deg,var(--mint),var(--lime));color:#06120f;font-weight:600;box-shadow:0 8px 30px rgba(94,242,200,.3)}.p-w:hover{transform:translateY(-1px);box-shadow:0 12px 40px rgba(94,242,200,.45)}
+.p-g{background:var(--glass);border:1px solid var(--gl);backdrop-filter:blur(12px)}.p-g:hover{background:rgba(255,255,255,.12)}
+.eb{font-size:12.5px;color:var(--soft);letter-spacing:.02em}
+.h2{font-size:clamp(32px,4.6vw,54px);font-weight:500;letter-spacing:-.04em;line-height:1.02;text-wrap:balance}
+.h2 i{font-style:normal;color:var(--soft)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+/* blur-in words */
+.bw span{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(10px);transition:opacity .9s,filter .9s,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms)}
+.in .bw span,.bw.in span{opacity:1;filter:blur(0);transform:none}
+.rv{opacity:0;filter:blur(10px);transform:translateY(18px);transition:opacity 1s,filter 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bw span,.rv{opacity:1;filter:none;transform:none}html{scroll-behavior:auto}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.475.0/dist/umd/lucide.min.js"></script>
+<style>.lic{display:inline-block;vertical-align:-3px;flex:none}svg.lucide{flex:none}.bi{display:inline-grid;place-items:center;flex:none}.bi svg{width:100%;height:100%}</style>
+<script>
+window.paintIcons=function(root){root=root||document;
+ try{if(window.lucide)lucide.createIcons({attrs:{'stroke-width':1.8}})}catch(e){}
+ root.querySelectorAll('.bi:not([data-done])').forEach(function(el){el.setAttribute('data-done','1');var s=el.dataset.brand,c=el.dataset.c||'#fff';
+  (window.__bi=window.__bi||{});var p=window.__bi[s]||(window.__bi[s]=fetch('https://cdn.jsdelivr.net/npm/simple-icons@16/icons/'+s+'.svg').then(function(r){if(!r.ok)throw 0;return r.text()}));
+  p.then(function(t){el.innerHTML=t.replace('<svg','<svg fill="'+c+'"')}).catch(function(){el.innerHTML='<i data-lucide="'+(el.dataset.fb||'circle')+'" style="width:100%;height:100%"></i>';try{lucide.createIcons({attrs:{'stroke-width':1.8}})}catch(e){}})})};
+document.addEventListener('DOMContentLoaded',function(){paintIcons()});
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="emg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2c8"/><stop offset="1" stop-color="#c6f66e"/></linearGradient></defs></svg>
+
+<style>
+.ld{position:fixed;inset:0;z-index:100;background:#050606;display:grid;place-items:center;cursor:pointer;transition:background-color .55s ease}
+.ld svg{width:84px;height:auto;overflow:visible;transition:transform .75s cubic-bezier(.7,0,.2,1),filter .75s,opacity .6s .15s}
+.ld svg{filter:drop-shadow(0 0 16px rgba(94,242,200,.6))}
+@keyframes ldraw{to{stroke-dashoffset:0}}
+.ld.open{background-color:rgba(5,6,6,0);pointer-events:none}
+.ld svg.fly{transition:transform .7s cubic-bezier(.65,0,.2,1),filter .7s}
+@media (prefers-reduced-motion:reduce){.ld{display:none}}
+</style>
+<div class="ld" id="ld" aria-hidden="true"><svg class="hem hemh" viewBox="-6 -6 1008 1128" aria-hidden="true"><path d="M158.5 458.0 L158.5 468.0 L159.6 477.3 L161.9 485.7 L166.9 500.0 L173.0 512.0 L179.8 523.6 L184.3 528.4 L186.4 529.6 L188.6 530.0 L190.3 529.8 L192.1 528.8 L194.4 525.2 L195.1 521.3 L196.6 505.0 L198.0 499.3 L200.0 494.7 L202.9 490.5 L206.4 487.2 L210.7 484.4 L215.0 482.6 L219.7 481.6 L225.0 481.2 L244.3 482.4 L319.7 499.8 L338.0 502.6 L348.7 502.8 L355.7 501.6 L362.7 499.2 L368.0 496.2 L373.2 492.0 L378.5 486.3 L382.5 480.3 L385.1 474.0 L386.3 467.7 L386.0 463.7 L385.1 460.0 L383.4 456.3 L381.0 452.7 L377.8 449.3 L374.0 446.1 L370.0 443.6 L365.7 441.6 L259.0 410.9 L232.7 405.8 L222.3 404.5 L210.7 405.0 L200.7 407.3 L188.7 411.8 L184.3 414.3 L180.4 417.2 L172.1 425.7 L165.5 435.7 L161.0 446.3 L159.4 452.3Z M184.5 350.3 L183.1 362.7 L183.1 370.3 L183.6 375.3 L184.8 378.9 L186.4 381.7 L188.7 383.9 L191.4 385.4 L194.3 386.1 L198.0 386.2 L213.7 383.9 L220.0 383.5 L232.7 384.4 L241.0 385.6 L333.7 413.8 L392.3 429.7 L399.7 430.4 L407.0 429.4 L415.7 426.5 L423.0 422.6 L428.4 417.9 L433.3 411.7 L436.9 404.7 L439.3 397.0 L439.6 392.7 L439.1 388.3 L437.7 383.7 L435.2 378.7 L432.5 374.8 L429.1 371.3 L425.3 368.4 L421.0 366.0 L393.7 354.8 L285.7 315.8 L274.3 312.1 L259.0 308.4 L248.0 307.5 L234.3 309.0 L221.0 312.5 L209.3 317.5 L201.1 323.5 L194.1 331.0 L187.9 341.0Z M226.9 262.0 L225.3 270.7 L225.6 278.0 L226.4 280.6 L227.8 282.9 L229.5 284.6 L231.8 286.0 L237.3 287.4 L261.7 289.5 L284.0 295.2 L416.7 345.4 L426.3 348.6 L436.0 350.1 L443.0 350.2 L450.0 348.8 L458.0 345.8 L465.0 341.4 L471.1 335.8 L475.0 330.0 L477.5 323.3 L478.4 317.7 L478.5 311.0 L477.9 305.7 L476.6 300.7 L474.4 296.0 L471.6 291.8 L467.9 288.0 L463.7 284.9 L455.0 280.4 L398.3 254.6 L337.0 228.9 L320.0 222.8 L311.0 220.0 L295.0 217.3 L279.7 217.3 L274.0 218.1 L269.0 219.3 L254.7 225.0 L249.7 227.9 L245.4 231.1 L240.9 235.4 L236.8 240.3 L231.4 249.3Z M317.5 184.3 L315.9 191.0 L316.3 196.6 L318.8 201.2 L323.1 204.6 L352.3 215.6 L445.7 258.9 L464.0 266.0 L471.3 267.4 L478.3 267.2 L485.3 265.6 L493.0 262.3 L499.0 258.1 L504.4 252.6 L507.9 247.0 L510.7 240.0 L511.6 235.7 L511.7 231.0 L511.1 226.3 L509.6 221.7 L507.5 217.7 L504.7 213.8 L501.2 210.2 L496.7 206.5 L487.3 200.7 L442.0 175.1 L406.0 158.0 L388.3 151.4 L378.0 149.4 L367.0 149.2 L355.7 151.4 L345.0 155.1 L336.0 160.6 L327.6 168.1 L321.7 175.7Z M430.7 134.7 L430.8 137.2 L432.1 140.0 L434.3 142.2 L437.1 143.9 L441.3 145.6 L461.3 151.3 L477.3 157.5 L483.3 160.4 L489.0 164.9 L499.8 176.8 L503.7 179.8 L507.7 182.2 L515.3 185.4 L528.3 189.8 L540.0 192.6 L548.3 193.9 L571.7 194.7 L588.0 193.3 L597.0 191.6 L677.7 169.9 L682.6 167.8 L685.9 165.7 L688.1 163.0 L689.0 159.9 L688.7 156.7 L686.9 153.0 L683.7 149.1 L679.3 144.9 L674.7 141.3 L670.0 138.5 L658.3 133.8 L642.3 130.5 L630.7 129.2 L611.3 130.1 L589.3 133.4 L584.7 133.4 L579.7 132.8 L572.0 130.8 L564.0 127.9 L525.3 109.5 L513.0 105.9 L504.3 104.3 L490.7 104.0 L482.3 104.4 L470.0 106.8 L462.0 109.3 L448.7 115.9 L440.4 121.4 L436.5 124.8 L433.4 128.4 L431.5 131.7Z M30.3 26.0 L19.3 37.0 L15.0 42.7 L11.0 49.0 L5.3 61.0 L2.7 69.3 L1.0 77.0 L0.7 81.0 L0.0 81.7 L0.0 1040.0 L0.7 1040.7 L1.0 1044.7 L2.7 1052.3 L7.0 1064.7 L12.0 1074.3 L19.3 1084.7 L30.3 1095.7 L36.0 1100.0 L42.3 1104.0 L50.3 1108.0 L60.3 1111.7 L70.3 1114.0 L79.0 1115.0 L916.0 1115.0 L928.0 1113.3 L940.7 1109.7 L952.7 1104.0 L959.0 1100.0 L964.7 1095.7 L975.7 1084.7 L980.0 1079.0 L984.0 1072.7 L988.0 1064.7 L991.7 1054.7 L994.0 1044.7 L995.0 1036.0 L995.0 85.7 L993.3 73.7 L989.7 61.0 L984.0 49.0 L980.0 42.7 L975.7 37.0 L964.7 26.0 L959.0 21.7 L952.7 17.7 L944.7 13.7 L934.7 10.0 L924.7 7.7 L916.0 6.7 L79.0 6.7 L67.0 8.3 L54.3 12.0 L42.3 17.7 L36.0 21.7Z M58.7 1053.3 L52.7 1046.0 L47.7 1037.3 L44.0 1027.3 L42.3 1018.7 L42.0 1007.7 L42.3 1007.3 L42.3 905.7 L42.7 893.4 L54.9 883.9 L59.1 879.5 L63.2 873.0 L74.4 852.0 L82.8 839.7 L98.1 819.0 L116.8 799.1 L138.7 779.6 L175.7 752.1 L210.3 731.2 L241.0 715.3 L253.3 709.5 L302.7 688.5 L415.3 646.0 L461.0 625.5 L509.3 598.9 L515.2 597.1 L517.5 597.4 L519.1 598.3 L519.9 599.6 L520.0 601.2 L518.3 605.3 L514.2 610.3 L504.5 620.6 L495.3 628.7 L467.0 650.4 L424.3 676.0 L356.3 711.7 L325.0 729.9 L275.3 764.3 L249.7 784.8 L240.8 792.8 L210.1 824.7 L191.1 848.7 L184.0 858.3 L172.1 877.0 L166.8 886.3 L150.3 920.0 L140.1 942.0 L135.5 954.3 L129.8 974.0 L127.8 982.7 L119.8 1033.3 L116.0 1072.4 L100.0 1073.0 L94.0 1072.3 L87.7 1071.0 L77.7 1067.3 L72.7 1064.7 L64.7 1059.0Z M930.3 1059.0 L926.0 1062.3 L917.3 1067.3 L906.0 1071.3 L895.0 1073.0 L873.0 1072.3 L864.3 1059.0 L857.8 1051.3 L742.4 935.7 L709.1 898.7 L703.4 891.3 L693.7 876.7 L681.3 856.0 L673.2 839.7 L666.7 821.7 L660.3 795.0 L658.8 784.7 L659.0 766.3 L662.4 745.7 L662.6 741.1 L662.1 739.1 L661.1 737.6 L659.5 736.6 L657.5 736.4 L652.7 737.6 L645.0 741.3 L631.7 749.5 L623.0 755.4 L600.4 774.3 L582.3 793.3 L576.4 801.0 L567.8 813.7 L554.1 838.0 L547.0 854.3 L540.2 876.3 L536.2 897.7 L535.4 908.0 L535.5 938.3 L538.8 968.3 L544.2 990.3 L551.4 1012.7 L570.8 1058.0 L577.9 1072.3 L565.7 1072.7 L393.7 1072.7 L381.5 1072.3 L378.9 1057.3 L373.2 1016.7 L372.8 1010.0 L373.6 975.3 L374.5 965.0 L379.6 932.3 L384.7 910.0 L387.9 899.7 L397.8 871.3 L414.9 836.0 L420.5 826.7 L434.9 805.0 L450.9 784.3 L457.6 776.4 L477.7 757.1 L495.0 741.9 L504.7 735.1 L532.7 717.6 L571.3 698.7 L643.0 672.5 L689.3 652.6 L700.3 647.4 L723.7 634.9 L781.7 597.4 L790.7 592.0 L810.7 582.1 L846.7 567.6 L853.7 564.2 L858.6 560.7 L862.8 556.8 L866.2 552.3 L868.7 547.7 L871.0 540.3 L872.1 532.7 L871.6 523.7 L870.1 515.7 L867.4 509.0 L863.9 503.5 L859.2 499.2 L854.0 496.4 L849.0 495.2 L842.7 494.8 L836.3 495.3 L825.7 496.9 L817.0 498.7 L768.4 511.4 L765.5 511.4 L763.3 510.8 L761.8 509.7 L761.2 508.0 L761.3 506.3 L762.3 504.2 L765.8 500.5 L772.3 496.3 L785.7 489.0 L803.0 481.3 L842.0 469.5 L849.3 465.6 L855.0 460.5 L859.2 454.3 L862.8 446.7 L864.5 439.7 L865.0 432.3 L863.7 424.0 L861.1 415.3 L857.4 408.4 L852.9 402.8 L847.3 398.4 L840.3 394.7 L832.7 392.6 L826.0 392.1 L819.3 393.0 L796.0 397.6 L736.3 412.1 L733.1 412.5 L730.4 412.2 L728.5 411.1 L727.7 409.5 L727.8 407.6 L728.9 405.6 L733.4 401.5 L740.3 397.4 L757.7 388.6 L790.3 376.4 L822.0 367.9 L827.9 365.1 L832.4 361.5 L836.4 356.3 L839.3 350.0 L841.4 341.7 L842.0 334.3 L841.0 327.0 L838.4 318.0 L835.0 310.7 L830.6 304.1 L826.9 300.0 L822.7 296.4 L818.0 293.3 L813.0 290.9 L809.0 289.5 L804.7 288.7 L792.3 288.4 L781.7 289.4 L753.0 293.8 L686.0 311.1 L682.8 311.5 L680.4 311.2 L678.8 310.4 L677.9 309.0 L677.9 307.2 L678.8 305.3 L683.1 301.3 L701.3 291.0 L711.7 285.7 L740.0 275.6 L786.3 264.5 L793.2 261.1 L796.0 258.9 L798.6 255.9 L800.6 252.7 L802.1 249.0 L803.3 241.0 L802.4 227.0 L801.2 221.7 L799.6 217.3 L793.7 207.7 L785.9 199.0 L777.3 192.6 L768.0 188.2 L759.0 185.9 L749.0 184.8 L741.3 184.8 L730.3 185.9 L719.7 187.9 L663.0 201.9 L625.7 213.3 L589.3 226.8 L556.7 241.4 L548.4 246.2 L544.3 250.1 L541.1 254.7 L533.4 271.0 L530.4 276.0 L517.0 291.7 L512.9 298.3 L511.4 302.7 L510.7 307.3 L510.8 330.0 L509.6 335.7 L507.6 342.3 L504.1 350.3 L497.0 364.0 L480.5 389.0 L477.2 394.7 L474.8 400.7 L468.5 422.0 L464.6 431.0 L459.3 439.0 L452.3 447.6 L431.0 467.8 L425.5 473.7 L409.8 496.3 L402.4 505.1 L396.0 510.8 L386.7 517.5 L379.0 521.9 L371.3 525.1 L356.7 529.0 L346.7 531.0 L313.0 531.5 L306.0 532.1 L300.7 533.1 L289.7 536.9 L281.0 540.6 L263.0 550.6 L254.0 556.3 L203.3 593.9 L170.0 622.4 L141.0 648.5 L114.4 675.0 L88.6 702.7 L62.4 735.0 L54.4 746.0 L42.7 758.7 L42.3 746.7 L42.3 114.3 L42.0 114.0 L42.0 106.7 L42.7 100.7 L44.0 94.3 L47.7 84.3 L50.3 79.3 L54.7 73.0 L58.7 68.3 L64.7 62.7 L72.7 57.0 L81.7 52.7 L92.0 49.7 L100.0 48.7 L107.3 48.7 L107.7 49.0 L887.3 49.0 L887.7 48.7 L895.0 48.7 L901.0 49.3 L907.3 50.7 L917.3 54.3 L922.3 57.0 L928.7 61.3 L933.3 65.3 L939.0 71.3 L944.7 79.3 L949.0 88.3 L952.0 98.7 L953.0 106.7 L953.0 114.0 L952.7 114.3 L952.7 697.7 L952.2 709.9 L936.3 705.4 L927.0 701.8 L896.3 684.5 L887.3 678.7 L868.0 662.9 L860.5 656.2 L852.1 645.7 L838.4 624.2 L833.9 620.5 L829.0 619.2 L824.3 619.9 L819.3 621.8 L812.3 625.8 L804.3 631.1 L793.6 640.2 L781.9 653.3 L774.6 664.3 L769.9 673.3 L766.9 680.3 L763.4 692.0 L762.4 704.7 L762.4 715.3 L762.9 721.3 L764.6 729.7 L767.0 737.7 L769.4 743.3 L781.5 764.0 L786.2 770.7 L798.2 784.3 L806.4 792.5 L879.7 856.3 L889.0 865.1 L912.2 891.0 L918.5 898.7 L922.6 905.0 L934.8 927.0 L937.6 931.1 L940.6 934.2 L952.2 943.8 L952.7 956.0 L953.0 1015.0 L952.0 1023.0 L949.0 1033.3 L944.7 1042.3 L939.0 1050.3Z" fill="url(#emg)" fill-rule="evenodd"/></svg></div>
+<canvas id="wave" aria-hidden="true" style="transition:opacity .3s;position:fixed;inset:0;z-index:-1;width:100vw;height:100vh;pointer-events:none"></canvas>
+
+<style>
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(120% 80% at 50% 50%,#0b2a26 0%,#08100f 70%)}
+.bg b{position:absolute;border-radius:50%;filter:blur(100px);opacity:.75}
+.b1{width:60vw;height:60vw;left:-15vw;top:-20vw;background:#0d7a68;animation:d1 22s ease-in-out infinite alternate}
+.b2{width:50vw;height:50vw;right:-15vw;top:20vh;background:#0e5560;animation:d2 26s ease-in-out infinite alternate}
+.b3{width:60vw;height:50vw;left:20vw;top:30vh;background:#3f7a1e;animation:d1 30s ease-in-out infinite alternate-reverse}
+@keyframes d1{to{transform:translate(12vw,10vh) scale(1.15)}}
+@keyframes d2{to{transform:translate(-14vw,-8vh) scale(.9)}}
+.bg::after{content:"";position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(14,15,16,.6);border:1px solid var(--gl);backdrop-filter:blur(16px);white-space:nowrap}
+.top .lg{display:flex;align-items:center;gap:8px;padding:0 12px 0 10px;font-weight:600;font-size:14.5px}
+.top nav{display:flex}
+.top nav a{padding:8px 12px;border-radius:999px;font-size:13.5px;color:var(--soft)}
+.top nav a:hover{color:var(--fg);background:var(--glass)}
+.top .pill{height:36px;padding:0 16px;font-size:13.5px}
+@media (max-width:680px){.top nav{display:none}}
+</style>
+<div class="bg" aria-hidden="true"><b class="b1"></b><b class="b2"></b><b class="b3"></b></div>
+<header class="top">
+<a class="lg" href="#top" aria-label="Mogul Group home"><svg class="hem " width="17" height="19" viewBox="-6 -6 1008 1128" aria-hidden="true"><path d="M158.5 458.0 L158.5 468.0 L159.6 477.3 L161.9 485.7 L166.9 500.0 L173.0 512.0 L179.8 523.6 L184.3 528.4 L186.4 529.6 L188.6 530.0 L190.3 529.8 L192.1 528.8 L194.4 525.2 L195.1 521.3 L196.6 505.0 L198.0 499.3 L200.0 494.7 L202.9 490.5 L206.4 487.2 L210.7 484.4 L215.0 482.6 L219.7 481.6 L225.0 481.2 L244.3 482.4 L319.7 499.8 L338.0 502.6 L348.7 502.8 L355.7 501.6 L362.7 499.2 L368.0 496.2 L373.2 492.0 L378.5 486.3 L382.5 480.3 L385.1 474.0 L386.3 467.7 L386.0 463.7 L385.1 460.0 L383.4 456.3 L381.0 452.7 L377.8 449.3 L374.0 446.1 L370.0 443.6 L365.7 441.6 L259.0 410.9 L232.7 405.8 L222.3 404.5 L210.7 405.0 L200.7 407.3 L188.7 411.8 L184.3 414.3 L180.4 417.2 L172.1 425.7 L165.5 435.7 L161.0 446.3 L159.4 452.3Z M184.5 350.3 L183.1 362.7 L183.1 370.3 L183.6 375.3 L184.8 378.9 L186.4 381.7 L188.7 383.9 L191.4 385.4 L194.3 386.1 L198.0 386.2 L213.7 383.9 L220.0 383.5 L232.7 384.4 L241.0 385.6 L333.7 413.8 L392.3 429.7 L399.7 430.4 L407.0 429.4 L415.7 426.5 L423.0 422.6 L428.4 417.9 L433.3 411.7 L436.9 404.7 L439.3 397.0 L439.6 392.7 L439.1 388.3 L437.7 383.7 L435.2 378.7 L432.5 374.8 L429.1 371.3 L425.3 368.4 L421.0 366.0 L393.7 354.8 L285.7 315.8 L274.3 312.1 L259.0 308.4 L248.0 307.5 L234.3 309.0 L221.0 312.5 L209.3 317.5 L201.1 323.5 L194.1 331.0 L187.9 341.0Z M226.9 262.0 L225.3 270.7 L225.6 278.0 L226.4 280.6 L227.8 282.9 L229.5 284.6 L231.8 286.0 L237.3 287.4 L261.7 289.5 L284.0 295.2 L416.7 345.4 L426.3 348.6 L436.0 350.1 L443.0 350.2 L450.0 348.8 L458.0 345.8 L465.0 341.4 L471.1 335.8 L475.0 330.0 L477.5 323.3 L478.4 317.7 L478.5 311.0 L477.9 305.7 L476.6 300.7 L474.4 296.0 L471.6 291.8 L467.9 288.0 L463.7 284.9 L455.0 280.4 L398.3 254.6 L337.0 228.9 L320.0 222.8 L311.0 220.0 L295.0 217.3 L279.7 217.3 L274.0 218.1 L269.0 219.3 L254.7 225.0 L249.7 227.9 L245.4 231.1 L240.9 235.4 L236.8 240.3 L231.4 249.3Z M317.5 184.3 L315.9 191.0 L316.3 196.6 L318.8 201.2 L323.1 204.6 L352.3 215.6 L445.7 258.9 L464.0 266.0 L471.3 267.4 L478.3 267.2 L485.3 265.6 L493.0 262.3 L499.0 258.1 L504.4 252.6 L507.9 247.0 L510.7 240.0 L511.6 235.7 L511.7 231.0 L511.1 226.3 L509.6 221.7 L507.5 217.7 L504.7 213.8 L501.2 210.2 L496.7 206.5 L487.3 200.7 L442.0 175.1 L406.0 158.0 L388.3 151.4 L378.0 149.4 L367.0 149.2 L355.7 151.4 L345.0 155.1 L336.0 160.6 L327.6 168.1 L321.7 175.7Z M430.7 134.7 L430.8 137.2 L432.1 140.0 L434.3 142.2 L437.1 143.9 L441.3 145.6 L461.3 151.3 L477.3 157.5 L483.3 160.4 L489.0 164.9 L499.8 176.8 L503.7 179.8 L507.7 182.2 L515.3 185.4 L528.3 189.8 L540.0 192.6 L548.3 193.9 L571.7 194.7 L588.0 193.3 L597.0 191.6 L677.7 169.9 L682.6 167.8 L685.9 165.7 L688.1 163.0 L689.0 159.9 L688.7 156.7 L686.9 153.0 L683.7 149.1 L679.3 144.9 L674.7 141.3 L670.0 138.5 L658.3 133.8 L642.3 130.5 L630.7 129.2 L611.3 130.1 L589.3 133.4 L584.7 133.4 L579.7 132.8 L572.0 130.8 L564.0 127.9 L525.3 109.5 L513.0 105.9 L504.3 104.3 L490.7 104.0 L482.3 104.4 L470.0 106.8 L462.0 109.3 L448.7 115.9 L440.4 121.4 L436.5 124.8 L433.4 128.4 L431.5 131.7Z M30.3 26.0 L19.3 37.0 L15.0 42.7 L11.0 49.0 L5.3 61.0 L2.7 69.3 L1.0 77.0 L0.7 81.0 L0.0 81.7 L0.0 1040.0 L0.7 1040.7 L1.0 1044.7 L2.7 1052.3 L7.0 1064.7 L12.0 1074.3 L19.3 1084.7 L30.3 1095.7 L36.0 1100.0 L42.3 1104.0 L50.3 1108.0 L60.3 1111.7 L70.3 1114.0 L79.0 1115.0 L916.0 1115.0 L928.0 1113.3 L940.7 1109.7 L952.7 1104.0 L959.0 1100.0 L964.7 1095.7 L975.7 1084.7 L980.0 1079.0 L984.0 1072.7 L988.0 1064.7 L991.7 1054.7 L994.0 1044.7 L995.0 1036.0 L995.0 85.7 L993.3 73.7 L989.7 61.0 L984.0 49.0 L980.0 42.7 L975.7 37.0 L964.7 26.0 L959.0 21.7 L952.7 17.7 L944.7 13.7 L934.7 10.0 L924.7 7.7 L916.0 6.7 L79.0 6.7 L67.0 8.3 L54.3 12.0 L42.3 17.7 L36.0 21.7Z M58.7 1053.3 L52.7 1046.0 L47.7 1037.3 L44.0 1027.3 L42.3 1018.7 L42.0 1007.7 L42.3 1007.3 L42.3 905.7 L42.7 893.4 L54.9 883.9 L59.1 879.5 L63.2 873.0 L74.4 852.0 L82.8 839.7 L98.1 819.0 L116.8 799.1 L138.7 779.6 L175.7 752.1 L210.3 731.2 L241.0 715.3 L253.3 709.5 L302.7 688.5 L415.3 646.0 L461.0 625.5 L509.3 598.9 L515.2 597.1 L517.5 597.4 L519.1 598.3 L519.9 599.6 L520.0 601.2 L518.3 605.3 L514.2 610.3 L504.5 620.6 L495.3 628.7 L467.0 650.4 L424.3 676.0 L356.3 711.7 L325.0 729.9 L275.3 764.3 L249.7 784.8 L240.8 792.8 L210.1 824.7 L191.1 848.7 L184.0 858.3 L172.1 877.0 L166.8 886.3 L150.3 920.0 L140.1 942.0 L135.5 954.3 L129.8 974.0 L127.8 982.7 L119.8 1033.3 L116.0 1072.4 L100.0 1073.0 L94.0 1072.3 L87.7 1071.0 L77.7 1067.3 L72.7 1064.7 L64.7 1059.0Z M930.3 1059.0 L926.0 1062.3 L917.3 1067.3 L906.0 1071.3 L895.0 1073.0 L873.0 1072.3 L864.3 1059.0 L857.8 1051.3 L742.4 935.7 L709.1 898.7 L703.4 891.3 L693.7 876.7 L681.3 856.0 L673.2 839.7 L666.7 821.7 L660.3 795.0 L658.8 784.7 L659.0 766.3 L662.4 745.7 L662.6 741.1 L662.1 739.1 L661.1 737.6 L659.5 736.6 L657.5 736.4 L652.7 737.6 L645.0 741.3 L631.7 749.5 L623.0 755.4 L600.4 774.3 L582.3 793.3 L576.4 801.0 L567.8 813.7 L554.1 838.0 L547.0 854.3 L540.2 876.3 L536.2 897.7 L535.4 908.0 L535.5 938.3 L538.8 968.3 L544.2 990.3 L551.4 1012.7 L570.8 1058.0 L577.9 1072.3 L565.7 1072.7 L393.7 1072.7 L381.5 1072.3 L378.9 1057.3 L373.2 1016.7 L372.8 1010.0 L373.6 975.3 L374.5 965.0 L379.6 932.3 L384.7 910.0 L387.9 899.7 L397.8 871.3 L414.9 836.0 L420.5 826.7 L434.9 805.0 L450.9 784.3 L457.6 776.4 L477.7 757.1 L495.0 741.9 L504.7 735.1 L532.7 717.6 L571.3 698.7 L643.0 672.5 L689.3 652.6 L700.3 647.4 L723.7 634.9 L781.7 597.4 L790.7 592.0 L810.7 582.1 L846.7 567.6 L853.7 564.2 L858.6 560.7 L862.8 556.8 L866.2 552.3 L868.7 547.7 L871.0 540.3 L872.1 532.7 L871.6 523.7 L870.1 515.7 L867.4 509.0 L863.9 503.5 L859.2 499.2 L854.0 496.4 L849.0 495.2 L842.7 494.8 L836.3 495.3 L825.7 496.9 L817.0 498.7 L768.4 511.4 L765.5 511.4 L763.3 510.8 L761.8 509.7 L761.2 508.0 L761.3 506.3 L762.3 504.2 L765.8 500.5 L772.3 496.3 L785.7 489.0 L803.0 481.3 L842.0 469.5 L849.3 465.6 L855.0 460.5 L859.2 454.3 L862.8 446.7 L864.5 439.7 L865.0 432.3 L863.7 424.0 L861.1 415.3 L857.4 408.4 L852.9 402.8 L847.3 398.4 L840.3 394.7 L832.7 392.6 L826.0 392.1 L819.3 393.0 L796.0 397.6 L736.3 412.1 L733.1 412.5 L730.4 412.2 L728.5 411.1 L727.7 409.5 L727.8 407.6 L728.9 405.6 L733.4 401.5 L740.3 397.4 L757.7 388.6 L790.3 376.4 L822.0 367.9 L827.9 365.1 L832.4 361.5 L836.4 356.3 L839.3 350.0 L841.4 341.7 L842.0 334.3 L841.0 327.0 L838.4 318.0 L835.0 310.7 L830.6 304.1 L826.9 300.0 L822.7 296.4 L818.0 293.3 L813.0 290.9 L809.0 289.5 L804.7 288.7 L792.3 288.4 L781.7 289.4 L753.0 293.8 L686.0 311.1 L682.8 311.5 L680.4 311.2 L678.8 310.4 L677.9 309.0 L677.9 307.2 L678.8 305.3 L683.1 301.3 L701.3 291.0 L711.7 285.7 L740.0 275.6 L786.3 264.5 L793.2 261.1 L796.0 258.9 L798.6 255.9 L800.6 252.7 L802.1 249.0 L803.3 241.0 L802.4 227.0 L801.2 221.7 L799.6 217.3 L793.7 207.7 L785.9 199.0 L777.3 192.6 L768.0 188.2 L759.0 185.9 L749.0 184.8 L741.3 184.8 L730.3 185.9 L719.7 187.9 L663.0 201.9 L625.7 213.3 L589.3 226.8 L556.7 241.4 L548.4 246.2 L544.3 250.1 L541.1 254.7 L533.4 271.0 L530.4 276.0 L517.0 291.7 L512.9 298.3 L511.4 302.7 L510.7 307.3 L510.8 330.0 L509.6 335.7 L507.6 342.3 L504.1 350.3 L497.0 364.0 L480.5 389.0 L477.2 394.7 L474.8 400.7 L468.5 422.0 L464.6 431.0 L459.3 439.0 L452.3 447.6 L431.0 467.8 L425.5 473.7 L409.8 496.3 L402.4 505.1 L396.0 510.8 L386.7 517.5 L379.0 521.9 L371.3 525.1 L356.7 529.0 L346.7 531.0 L313.0 531.5 L306.0 532.1 L300.7 533.1 L289.7 536.9 L281.0 540.6 L263.0 550.6 L254.0 556.3 L203.3 593.9 L170.0 622.4 L141.0 648.5 L114.4 675.0 L88.6 702.7 L62.4 735.0 L54.4 746.0 L42.7 758.7 L42.3 746.7 L42.3 114.3 L42.0 114.0 L42.0 106.7 L42.7 100.7 L44.0 94.3 L47.7 84.3 L50.3 79.3 L54.7 73.0 L58.7 68.3 L64.7 62.7 L72.7 57.0 L81.7 52.7 L92.0 49.7 L100.0 48.7 L107.3 48.7 L107.7 49.0 L887.3 49.0 L887.7 48.7 L895.0 48.7 L901.0 49.3 L907.3 50.7 L917.3 54.3 L922.3 57.0 L928.7 61.3 L933.3 65.3 L939.0 71.3 L944.7 79.3 L949.0 88.3 L952.0 98.7 L953.0 106.7 L953.0 114.0 L952.7 114.3 L952.7 697.7 L952.2 709.9 L936.3 705.4 L927.0 701.8 L896.3 684.5 L887.3 678.7 L868.0 662.9 L860.5 656.2 L852.1 645.7 L838.4 624.2 L833.9 620.5 L829.0 619.2 L824.3 619.9 L819.3 621.8 L812.3 625.8 L804.3 631.1 L793.6 640.2 L781.9 653.3 L774.6 664.3 L769.9 673.3 L766.9 680.3 L763.4 692.0 L762.4 704.7 L762.4 715.3 L762.9 721.3 L764.6 729.7 L767.0 737.7 L769.4 743.3 L781.5 764.0 L786.2 770.7 L798.2 784.3 L806.4 792.5 L879.7 856.3 L889.0 865.1 L912.2 891.0 L918.5 898.7 L922.6 905.0 L934.8 927.0 L937.6 931.1 L940.6 934.2 L952.2 943.8 L952.7 956.0 L953.0 1015.0 L952.0 1023.0 L949.0 1033.3 L944.7 1042.3 L939.0 1050.3Z" fill="url(#emg)" fill-rule="evenodd"/></svg><span class="lgt">MOGUL</span></a>
+<nav aria-label="Main"><a href="#demo">Workflows</a><a href="#group">Availio</a></nav>
+<a class="pill p-w" href="https://mogulai.ca/booking">Book a call</a>
+</header>
+
+<style>
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:clamp(110px,16vh,150px) 0 clamp(24px,3vw,40px);overflow-x:clip;overflow-y:visible}
+.hero h1{font-size:clamp(52px,10vw,132px);font-weight:600;letter-spacing:-.06em;line-height:.95;max-width:none;margin:14px auto 14px;white-space:nowrap}
+
+/* Mogul Group lockup */
+.lock{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;text-align:center;perspective:900px;margin-top:6px}
+.lock .tilt{transform-style:preserve-3d}
+.mk3{position:relative;width:clamp(70px,9vw,104px);aspect-ratio:40/32;margin-bottom:clamp(10px,1.6vw,20px)}
+.mk3 svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 18px rgba(94,242,200,.45))}
+@keyframes mdraw{to{stroke-dashoffset:0}}
+@keyframes mrun{0%{stroke-dashoffset:14;opacity:0}10%{opacity:1}60%{stroke-dashoffset:-120;opacity:1}61%,100%{opacity:0;stroke-dashoffset:-120}}
+.mk3 i{position:absolute;left:50%;top:50%;width:150%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(94,242,200,.35);transform:translate(-50%,-50%) scale(.3);opacity:0}
+.go .mk3 .r1{animation:ring 3.4s ease-out 1.3s infinite}.go .mk3 .r2{animation:ring 3.4s ease-out 2s infinite}
+@keyframes ring{0%{transform:translate(-50%,-50%) scale(.3);opacity:.8}70%,100%{transform:translate(-50%,-50%) scale(1.6);opacity:0}}
+.wm{position:relative;font-size:clamp(56px,11vw,150px);font-weight:600;letter-spacing:-.06em;line-height:1;margin:0 0 10px;white-space:nowrap;padding:0 .05em .14em}
+.wm span.ln1,.wm span.ln2{display:inline-block;opacity:0;filter:blur(18px);transform:translateY(.35em) scale(.96);transition:opacity 1.1s,filter 1.1s,transform 1.2s cubic-bezier(.2,.9,.2,1)}
+.wm span.ln1{transition-delay:.45s}.wm span.ln2{transition-delay:.65s}
+.go .wm span.ln1,.go .wm span.ln2{opacity:1;filter:none;transform:none}
+.wm span.ln2{background:linear-gradient(100deg,#5ef2c8,#c6f66e 45%,#5ef2c8 90%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.14em;margin-bottom:-.14em;animation:gshift 7s ease-in-out infinite alternate}
+@keyframes gshift{to{background-position:100% 0}}
+.wm .sheen{display:none}
+
+/* Mogul Group mark */
+.mgx{overflow:visible}
+.mgx .ml{stroke-dasharray:136;stroke-dashoffset:136}
+.mgx .ms{stroke-dasharray:10 150;stroke-dashoffset:10;opacity:0}
+.mgx .nds circle{fill:#0b0d0d;stroke:#eafff8;stroke-width:1.8;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.mgx .core{transform-box:fill-box;transform-origin:center;transform:scale(0);filter:drop-shadow(0 0 6px rgba(94,242,200,.9))}
+.mgx .halo{fill:none;stroke:#5ef2c8;stroke-width:1.2;transform-box:fill-box;transform-origin:center;opacity:0}
+.go .mgx .ml,.ld .mgx .ml{animation:mgdraw 1.1s cubic-bezier(.65,0,.25,1) .15s forwards}
+.go .mgx .nds circle,.ld .mgx .nds circle{animation:mgpop .5s cubic-bezier(.3,1.6,.5,1) forwards}
+.go .mgx .nd0,.ld .mgx .nd0{animation-delay:.15s!important}.go .mgx .nd1,.ld .mgx .nd1{animation-delay:.42s!important}.go .mgx .nd2,.ld .mgx .nd2{animation-delay:.85s!important}.go .mgx .nd3,.ld .mgx .nd3{animation-delay:1.1s!important}
+.go .mgx .core,.ld .mgx .core{animation:mgcore .7s cubic-bezier(.3,1.7,.5,1) .62s forwards}
+.go .mgx .halo{animation:mghalo 2.6s ease-out 1.4s infinite}
+.go .mgx .ms{animation:mgrun 3.2s cubic-bezier(.5,0,.3,1) 1.6s infinite}
+@keyframes mgdraw{to{stroke-dashoffset:0}}
+@keyframes mgpop{to{transform:scale(1)}}
+@keyframes mgcore{to{transform:scale(1)}}
+@keyframes mghalo{0%{opacity:.9;transform:scale(1)}80%,100%{opacity:0;transform:scale(3.2)}}
+@keyframes mgrun{0%{stroke-dashoffset:10;opacity:0}8%{opacity:1}55%{stroke-dashoffset:-136;opacity:1}56%,100%{stroke-dashoffset:-136;opacity:0}}
+.mk3{width:clamp(76px,9vw,108px)!important;aspect-ratio:52/54!important}
+.mk3 svg{filter:drop-shadow(0 0 22px rgba(94,242,200,.35))}
+.wm{font-weight:650}
+.wm span.ln2{font-weight:300;letter-spacing:-.045em}
+
+/* Mogul emblem */
+.mgm{display:block;overflow:visible}
+.mgh .mb{transform-box:view-box;transform:translateY(70px)}
+.go .mgh .mb,.ld .mgh .mb{animation:brise .9s cubic-bezier(.2,.9,.2,1) forwards}
+.go .mgh .mb1,.ld .mgh .mb1{animation-delay:.1s}.go .mgh .mb2,.ld .mgh .mb2{animation-delay:.2s}.go .mgh .mb3,.ld .mgh .mb3{animation-delay:.3s}
+@keyframes brise{to{transform:none}}
+.mgh .gl{opacity:0}
+.go .mgh .gl{animation:glint 4.5s cubic-bezier(.5,0,.3,1) 1.1s infinite}
+@keyframes glint{0%{transform:skewX(-18deg) translateX(0);opacity:1}35%{transform:skewX(-18deg) translateX(230px);opacity:1}36%,100%{opacity:0;transform:skewX(-18deg) translateX(230px)}}
+.lock{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;text-align:center;margin:4px 0 18px}
+.emb{width:clamp(120px,14vw,180px);filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+.emb svg{width:100%;height:auto}
+.wm2{margin:clamp(18px,2.4vw,28px) 0 0;display:flex;flex-direction:column;align-items:center;line-height:1}
+.wm2 .w1{font-family:"Inter Tight","Inter Display",Inter,sans-serif;font-weight:800;font-size:clamp(46px,8.4vw,112px);letter-spacing:.14em;margin-right:-.14em;opacity:0;filter:blur(14px);transform:translateY(16px);transition:opacity 1s .55s,filter 1s .55s,transform 1.1s cubic-bezier(.2,.9,.2,1) .55s}
+.wm2 .w2{display:flex;align-items:center;gap:clamp(10px,1.4vw,18px);margin-top:clamp(10px,1.4vw,16px);opacity:0;transition:opacity .8s .95s}
+.wm2 .w2 b{font-family:"Inter Display",Inter,sans-serif;font-weight:600;font-size:clamp(13px,1.5vw,19px);letter-spacing:.62em;padding-left:.62em;margin-right:0;color:#d7dedb}
+.wm2 .w2 i{display:block;height:3px;width:clamp(50px,7vw,96px);background:var(--mint);border-radius:2px;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.9,.2,1) 1.05s}
+.wm2 .w2 i:first-child{transform-origin:right}.wm2 .w2 i:last-child{transform-origin:left}
+.go .wm2 .w1{opacity:1;filter:none;transform:none}.go .wm2 .w2{opacity:1}.go .wm2 .w2 i{transform:none}
+.lg .lgt{font-family:"Inter Tight","Inter Display",Inter,sans-serif;font-weight:800;font-size:14px;letter-spacing:.14em}
+.ld svg.mgh{width:120px!important}
+
+/* hands emblem */
+.hem{display:block;overflow:visible}
+.emb{width:clamp(130px,15vw,190px)!important}
+.hemh{transform-origin:50% 100%}
+.go .emb .hemh{animation:hemin 1.1s cubic-bezier(.2,.9,.2,1) both,hemgrip .6s ease-in-out 1.25s both}
+.ld .hemh{animation:hemin .9s cubic-bezier(.2,.9,.2,1) both}
+@keyframes hemin{0%{opacity:0;transform:translateY(30px) scale(.82);filter:blur(12px)}100%{opacity:1;transform:none;filter:none}}
+@keyframes hemgrip{0%,100%{transform:none}35%{transform:scale(1.045)}65%{transform:scale(.985)}}
+.emb .hemh{opacity:0}
+.emb .esh{transform:skewX(-20deg) translateX(0)}
+.go .emb .esh{animation:esh 5s cubic-bezier(.5,0,.3,1) 1.9s infinite}
+@keyframes esh{0%{transform:skewX(-20deg) translateX(0)}30%,100%{transform:skewX(-20deg) translateX(1900px)}}
+.emb{filter:drop-shadow(0 20px 50px rgba(94,242,200,.2))}
+.wm2 .w1{font-family:Syncopate,"Inter Tight",sans-serif!important;font-weight:700!important;letter-spacing:.06em!important;margin-right:0!important;padding-left:.06em!important;font-size:clamp(40px,7.4vw,96px)!important}
+
+.lg .lgt{font-family:Syncopate,"Inter Tight",sans-serif!important;font-weight:700!important;letter-spacing:.06em!important;font-size:13px!important}
+.ld svg.hemh{width:min(260px,52vw)!important}
+.emb.arrive .hemh{animation:hemgrip .6s ease-in-out .05s both!important;opacity:1}
+.emb.wait .hemh{opacity:0!important;animation:none!important}
+
+/* zoom-out intro */
+html.zooming,html.zooming body{overflow:hidden}
+.zcov{position:fixed;inset:0;z-index:200;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 0,transparent 18%,#050606 60%);opacity:1;transition:opacity 1.2s ease .2s}
+.zcov.off{opacity:0}
+
+/* Tiramani-style intro */
+.ld{background:none!important;display:block!important;transition:opacity .2s!important}
+.ld::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0f4a40,#06231f 55%,#030f0d);transition:opacity .42s ease}
+.ld.go::before{opacity:0}
+.ld .ldp{position:absolute;inset:0;pointer-events:none}
+.ld svg.hemh{position:fixed;left:50%;top:50%;width:min(280px,56vw)!important;margin:0;translate:-50% -50%;opacity:0;clip-path:inset(100% -30% -30% -30%);animation:none!important;
+ transition:clip-path .6s cubic-bezier(.3,.7,.2,1),opacity .2s,transform .55s cubic-bezier(.6,0,.2,1)!important;transform-origin:50% 50%;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35)) drop-shadow(0 0 30px rgba(94,242,200,.35))}
+.ld.on svg.hemh{opacity:1;clip-path:inset(-30% -30% -30% -30%)}
+.ld.out{opacity:0;pointer-events:none}
+.zcov{display:none}
+.hero .tagl{font-size:clamp(22px,2.8vw,34px);font-weight:500;letter-spacing:-.03em;color:var(--fg);margin:0 0 14px}
+.hero h1 .s{background:linear-gradient(100deg,var(--mint),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero p{color:var(--soft);font-size:clamp(16px,1.6vw,18px);max-width:44ch;margin:0 auto 26px}
+.hero .ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px;max-width:640px}
+.chips span{padding:7px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--gl);font-size:13px;color:#d6d9db;opacity:0;transform:scale(.8);filter:blur(6px);transition:all .6s cubic-bezier(.3,1.5,.5,1);transition-delay:calc(1.6s + var(--i)*90ms)}
+.go .chips span{opacity:1;transform:none;filter:none}
+/* phone */
+.ph{position:relative;margin-top:clamp(44px,7vh,72px);width:min(272px,68vw);aspect-ratio:70.6/146.6;border-radius:16%/7.7%;padding:4px;background:linear-gradient(135deg,#6f7377,#2b2d30 40%,#5a5e62 60%,#2b2d30);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28),0 50px 120px rgba(0,0,0,.65),0 0 90px rgba(94,242,200,.12);transform:translateY(40%);opacity:0;transition:transform 1.4s cubic-bezier(.2,.8,.2,1) .5s,opacity 1s .5s;font-family:-apple-system,"SF Pro Display","Inter Tight",system-ui,sans-serif}
+.go .ph{transform:none;opacity:1}
+.ph .btn{position:absolute;width:2px;background:linear-gradient(90deg,#55595d,#a4a8ad,#55595d);border-radius:2px}
+.ph .ac{left:-2px;top:17%;height:5%}.ph .v1{left:-2px;top:25%;height:9%}.ph .v2{left:-2px;top:36%;height:9%}.ph .pw{right:-2px;top:27%;height:14%}
+.ph .bz{position:relative;width:100%;height:100%;border-radius:15%/7.3%;background:#000;padding:4px;box-shadow:inset 0 0 0 1px #111}
+.scr{position:relative;width:100%;height:100%;border-radius:13%/6.2%;overflow:hidden;isolation:isolate;color:#fff;
+background:radial-gradient(120% 70% at 20% 95%,#58f0c4 0,transparent 55%),radial-gradient(110% 60% at 95% 70%,#c6f66e 0,transparent 50%),radial-gradient(90% 60% at 10% 30%,#0e7c6b 0,transparent 60%),linear-gradient(180deg,#04231f 0%,#0a4a40 45%,#1c7d5b 100%)}
+.scr::before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 70% 40%,rgba(255,255,255,.18),transparent 30%);filter:blur(20px);animation:sky 14s ease-in-out infinite alternate;z-index:-1}
+.scr::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 32%);pointer-events:none;z-index:9}
+.sb{position:absolute;top:2.6%;left:9%;right:7%;display:flex;justify-content:space-between;align-items:center;font-size:clamp(10px,3.4vw,13px);font-weight:600;z-index:3}
+.sb .ic{display:flex;gap:5px;align-items:center}
+.isl{position:absolute;top:2.1%;left:50%;width:33%;height:4.4%;border-radius:20px;background:#000;transform:translateX(-50%);z-index:4;transition:width .5s cubic-bezier(.3,1.4,.5,1)}
+.isl.wide{width:33%}
+.isl::after{content:"";position:absolute;right:14%;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2b3a55,#0b0f17 60%)}
+.lk{position:absolute;top:9.5%;left:50%;transform:translateX(-50%);opacity:.9}
+.time{position:absolute;top:13.2%;left:0;right:0;text-align:center;text-shadow:0 2px 20px rgba(0,0,0,.15)}
+.time small{display:block;font-size:clamp(12px,4vw,15px);font-weight:600;opacity:.9}
+.time b{display:block;font-size:clamp(60px,22vw,84px);font-weight:700;letter-spacing:-.02em;line-height:.95;margin-top:2px;color:rgba(255,255,255,.92)}
+.nt{position:absolute;left:3.5%;right:3.5%;top:43%;padding:11px 12px;border-radius:22px;background:rgba(40,46,45,.5);backdrop-filter:blur(26px) saturate(1.6);-webkit-backdrop-filter:blur(26px) saturate(1.6);text-align:left;font-size:12.5px;line-height:1.3;display:grid;grid-template-columns:34px 1fr;gap:0 10px;opacity:0;transform:translateY(-30px) scale(.94);transition:transform .7s cubic-bezier(.3,1.3,.5,1),opacity .4s}
+.nt.on{opacity:1;transform:none}
+.nt .ap{grid-row:span 2;width:34px;height:34px;border-radius:8px;background:linear-gradient(160deg,#1d2321,#050706);display:grid;place-items:center;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2)}
+.nt .hd{display:flex;align-items:baseline;gap:6px;font-weight:600;font-size:13px}
+.nt .hd em{font-style:normal;margin-left:auto;font-weight:400;font-size:11.5px;opacity:.6}
+.nt .tx{opacity:.92}
+.acts{grid-column:1/-1;display:flex;gap:6px;margin-top:0;max-height:0;overflow:hidden;opacity:0;transition:all .5s cubic-bezier(.2,.8,.2,1)}
+.nt.done .acts{max-height:50px;margin-top:10px;opacity:1}
+.acts span{flex:1;text-align:center;padding:8px;border-radius:12px;background:rgba(255,255,255,.14);font-size:12.5px;font-weight:500}
+.acts span.y{background:rgba(255,255,255,.9);color:#0a1514;font-weight:600}
+.acts span.y.tap{animation:tap .45s}
+@keyframes tap{50%{transform:scale(.9);background:#fff}}
+.ok{position:absolute;left:3.5%;right:3.5%;top:43%;padding:11px 12px;border-radius:22px;background:rgba(40,46,45,.5);backdrop-filter:blur(26px) saturate(1.6);-webkit-backdrop-filter:blur(26px) saturate(1.6);font-size:12.5px;display:grid;grid-template-columns:34px 1fr;gap:0 10px;align-items:center;opacity:0;transform:translateY(-30px) scale(.94);transition:transform .7s cubic-bezier(.3,1.3,.5,1),opacity .4s;text-align:left}
+.ok.on{opacity:1;transform:none}
+.ok .ap{width:34px;height:34px;border-radius:8px;background:linear-gradient(160deg,#5ef2c8,#c6f66e);display:grid;place-items:center}
+.ok b{display:block;font-size:13px;font-weight:600}
+.nt.away{opacity:0;transform:translateY(-20px) scale(.9)}
+.lb{position:absolute;bottom:6.5%;width:15%;aspect-ratio:1;border-radius:50%;background:rgba(0,0,0,.28);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center}.l1{left:10%}.l2{right:10%}
+.hb{position:absolute;bottom:1.6%;left:50%;width:36%;height:4px;border-radius:4px;background:#fff;transform:translateX(-50%)}
+</style>
+<section class="hero" id="top">
+<div class="wrap" style="display:flex;flex-direction:column;align-items:center">
+<div class="lock" id="lock" aria-label="Mogul Group">
+<div class="emb"><svg class="hem hemh" viewBox="-6 -6 1008 1128" aria-hidden="true"><defs><clipPath id="ech"><path d="M158.5 458.0 L158.5 468.0 L159.6 477.3 L161.9 485.7 L166.9 500.0 L173.0 512.0 L179.8 523.6 L184.3 528.4 L186.4 529.6 L188.6 530.0 L190.3 529.8 L192.1 528.8 L194.4 525.2 L195.1 521.3 L196.6 505.0 L198.0 499.3 L200.0 494.7 L202.9 490.5 L206.4 487.2 L210.7 484.4 L215.0 482.6 L219.7 481.6 L225.0 481.2 L244.3 482.4 L319.7 499.8 L338.0 502.6 L348.7 502.8 L355.7 501.6 L362.7 499.2 L368.0 496.2 L373.2 492.0 L378.5 486.3 L382.5 480.3 L385.1 474.0 L386.3 467.7 L386.0 463.7 L385.1 460.0 L383.4 456.3 L381.0 452.7 L377.8 449.3 L374.0 446.1 L370.0 443.6 L365.7 441.6 L259.0 410.9 L232.7 405.8 L222.3 404.5 L210.7 405.0 L200.7 407.3 L188.7 411.8 L184.3 414.3 L180.4 417.2 L172.1 425.7 L165.5 435.7 L161.0 446.3 L159.4 452.3Z M184.5 350.3 L183.1 362.7 L183.1 370.3 L183.6 375.3 L184.8 378.9 L186.4 381.7 L188.7 383.9 L191.4 385.4 L194.3 386.1 L198.0 386.2 L213.7 383.9 L220.0 383.5 L232.7 384.4 L241.0 385.6 L333.7 413.8 L392.3 429.7 L399.7 430.4 L407.0 429.4 L415.7 426.5 L423.0 422.6 L428.4 417.9 L433.3 411.7 L436.9 404.7 L439.3 397.0 L439.6 392.7 L439.1 388.3 L437.7 383.7 L435.2 378.7 L432.5 374.8 L429.1 371.3 L425.3 368.4 L421.0 366.0 L393.7 354.8 L285.7 315.8 L274.3 312.1 L259.0 308.4 L248.0 307.5 L234.3 309.0 L221.0 312.5 L209.3 317.5 L201.1 323.5 L194.1 331.0 L187.9 341.0Z M226.9 262.0 L225.3 270.7 L225.6 278.0 L226.4 280.6 L227.8 282.9 L229.5 284.6 L231.8 286.0 L237.3 287.4 L261.7 289.5 L284.0 295.2 L416.7 345.4 L426.3 348.6 L436.0 350.1 L443.0 350.2 L450.0 348.8 L458.0 345.8 L465.0 341.4 L471.1 335.8 L475.0 330.0 L477.5 323.3 L478.4 317.7 L478.5 311.0 L477.9 305.7 L476.6 300.7 L474.4 296.0 L471.6 291.8 L467.9 288.0 L463.7 284.9 L455.0 280.4 L398.3 254.6 L337.0 228.9 L320.0 222.8 L311.0 220.0 L295.0 217.3 L279.7 217.3 L274.0 218.1 L269.0 219.3 L254.7 225.0 L249.7 227.9 L245.4 231.1 L240.9 235.4 L236.8 240.3 L231.4 249.3Z M317.5 184.3 L315.9 191.0 L316.3 196.6 L318.8 201.2 L323.1 204.6 L352.3 215.6 L445.7 258.9 L464.0 266.0 L471.3 267.4 L478.3 267.2 L485.3 265.6 L493.0 262.3 L499.0 258.1 L504.4 252.6 L507.9 247.0 L510.7 240.0 L511.6 235.7 L511.7 231.0 L511.1 226.3 L509.6 221.7 L507.5 217.7 L504.7 213.8 L501.2 210.2 L496.7 206.5 L487.3 200.7 L442.0 175.1 L406.0 158.0 L388.3 151.4 L378.0 149.4 L367.0 149.2 L355.7 151.4 L345.0 155.1 L336.0 160.6 L327.6 168.1 L321.7 175.7Z M430.7 134.7 L430.8 137.2 L432.1 140.0 L434.3 142.2 L437.1 143.9 L441.3 145.6 L461.3 151.3 L477.3 157.5 L483.3 160.4 L489.0 164.9 L499.8 176.8 L503.7 179.8 L507.7 182.2 L515.3 185.4 L528.3 189.8 L540.0 192.6 L548.3 193.9 L571.7 194.7 L588.0 193.3 L597.0 191.6 L677.7 169.9 L682.6 167.8 L685.9 165.7 L688.1 163.0 L689.0 159.9 L688.7 156.7 L686.9 153.0 L683.7 149.1 L679.3 144.9 L674.7 141.3 L670.0 138.5 L658.3 133.8 L642.3 130.5 L630.7 129.2 L611.3 130.1 L589.3 133.4 L584.7 133.4 L579.7 132.8 L572.0 130.8 L564.0 127.9 L525.3 109.5 L513.0 105.9 L504.3 104.3 L490.7 104.0 L482.3 104.4 L470.0 106.8 L462.0 109.3 L448.7 115.9 L440.4 121.4 L436.5 124.8 L433.4 128.4 L431.5 131.7Z M30.3 26.0 L19.3 37.0 L15.0 42.7 L11.0 49.0 L5.3 61.0 L2.7 69.3 L1.0 77.0 L0.7 81.0 L0.0 81.7 L0.0 1040.0 L0.7 1040.7 L1.0 1044.7 L2.7 1052.3 L7.0 1064.7 L12.0 1074.3 L19.3 1084.7 L30.3 1095.7 L36.0 1100.0 L42.3 1104.0 L50.3 1108.0 L60.3 1111.7 L70.3 1114.0 L79.0 1115.0 L916.0 1115.0 L928.0 1113.3 L940.7 1109.7 L952.7 1104.0 L959.0 1100.0 L964.7 1095.7 L975.7 1084.7 L980.0 1079.0 L984.0 1072.7 L988.0 1064.7 L991.7 1054.7 L994.0 1044.7 L995.0 1036.0 L995.0 85.7 L993.3 73.7 L989.7 61.0 L984.0 49.0 L980.0 42.7 L975.7 37.0 L964.7 26.0 L959.0 21.7 L952.7 17.7 L944.7 13.7 L934.7 10.0 L924.7 7.7 L916.0 6.7 L79.0 6.7 L67.0 8.3 L54.3 12.0 L42.3 17.7 L36.0 21.7Z M58.7 1053.3 L52.7 1046.0 L47.7 1037.3 L44.0 1027.3 L42.3 1018.7 L42.0 1007.7 L42.3 1007.3 L42.3 905.7 L42.7 893.4 L54.9 883.9 L59.1 879.5 L63.2 873.0 L74.4 852.0 L82.8 839.7 L98.1 819.0 L116.8 799.1 L138.7 779.6 L175.7 752.1 L210.3 731.2 L241.0 715.3 L253.3 709.5 L302.7 688.5 L415.3 646.0 L461.0 625.5 L509.3 598.9 L515.2 597.1 L517.5 597.4 L519.1 598.3 L519.9 599.6 L520.0 601.2 L518.3 605.3 L514.2 610.3 L504.5 620.6 L495.3 628.7 L467.0 650.4 L424.3 676.0 L356.3 711.7 L325.0 729.9 L275.3 764.3 L249.7 784.8 L240.8 792.8 L210.1 824.7 L191.1 848.7 L184.0 858.3 L172.1 877.0 L166.8 886.3 L150.3 920.0 L140.1 942.0 L135.5 954.3 L129.8 974.0 L127.8 982.7 L119.8 1033.3 L116.0 1072.4 L100.0 1073.0 L94.0 1072.3 L87.7 1071.0 L77.7 1067.3 L72.7 1064.7 L64.7 1059.0Z M930.3 1059.0 L926.0 1062.3 L917.3 1067.3 L906.0 1071.3 L895.0 1073.0 L873.0 1072.3 L864.3 1059.0 L857.8 1051.3 L742.4 935.7 L709.1 898.7 L703.4 891.3 L693.7 876.7 L681.3 856.0 L673.2 839.7 L666.7 821.7 L660.3 795.0 L658.8 784.7 L659.0 766.3 L662.4 745.7 L662.6 741.1 L662.1 739.1 L661.1 737.6 L659.5 736.6 L657.5 736.4 L652.7 737.6 L645.0 741.3 L631.7 749.5 L623.0 755.4 L600.4 774.3 L582.3 793.3 L576.4 801.0 L567.8 813.7 L554.1 838.0 L547.0 854.3 L540.2 876.3 L536.2 897.7 L535.4 908.0 L535.5 938.3 L538.8 968.3 L544.2 990.3 L551.4 1012.7 L570.8 1058.0 L577.9 1072.3 L565.7 1072.7 L393.7 1072.7 L381.5 1072.3 L378.9 1057.3 L373.2 1016.7 L372.8 1010.0 L373.6 975.3 L374.5 965.0 L379.6 932.3 L384.7 910.0 L387.9 899.7 L397.8 871.3 L414.9 836.0 L420.5 826.7 L434.9 805.0 L450.9 784.3 L457.6 776.4 L477.7 757.1 L495.0 741.9 L504.7 735.1 L532.7 717.6 L571.3 698.7 L643.0 672.5 L689.3 652.6 L700.3 647.4 L723.7 634.9 L781.7 597.4 L790.7 592.0 L810.7 582.1 L846.7 567.6 L853.7 564.2 L858.6 560.7 L862.8 556.8 L866.2 552.3 L868.7 547.7 L871.0 540.3 L872.1 532.7 L871.6 523.7 L870.1 515.7 L867.4 509.0 L863.9 503.5 L859.2 499.2 L854.0 496.4 L849.0 495.2 L842.7 494.8 L836.3 495.3 L825.7 496.9 L817.0 498.7 L768.4 511.4 L765.5 511.4 L763.3 510.8 L761.8 509.7 L761.2 508.0 L761.3 506.3 L762.3 504.2 L765.8 500.5 L772.3 496.3 L785.7 489.0 L803.0 481.3 L842.0 469.5 L849.3 465.6 L855.0 460.5 L859.2 454.3 L862.8 446.7 L864.5 439.7 L865.0 432.3 L863.7 424.0 L861.1 415.3 L857.4 408.4 L852.9 402.8 L847.3 398.4 L840.3 394.7 L832.7 392.6 L826.0 392.1 L819.3 393.0 L796.0 397.6 L736.3 412.1 L733.1 412.5 L730.4 412.2 L728.5 411.1 L727.7 409.5 L727.8 407.6 L728.9 405.6 L733.4 401.5 L740.3 397.4 L757.7 388.6 L790.3 376.4 L822.0 367.9 L827.9 365.1 L832.4 361.5 L836.4 356.3 L839.3 350.0 L841.4 341.7 L842.0 334.3 L841.0 327.0 L838.4 318.0 L835.0 310.7 L830.6 304.1 L826.9 300.0 L822.7 296.4 L818.0 293.3 L813.0 290.9 L809.0 289.5 L804.7 288.7 L792.3 288.4 L781.7 289.4 L753.0 293.8 L686.0 311.1 L682.8 311.5 L680.4 311.2 L678.8 310.4 L677.9 309.0 L677.9 307.2 L678.8 305.3 L683.1 301.3 L701.3 291.0 L711.7 285.7 L740.0 275.6 L786.3 264.5 L793.2 261.1 L796.0 258.9 L798.6 255.9 L800.6 252.7 L802.1 249.0 L803.3 241.0 L802.4 227.0 L801.2 221.7 L799.6 217.3 L793.7 207.7 L785.9 199.0 L777.3 192.6 L768.0 188.2 L759.0 185.9 L749.0 184.8 L741.3 184.8 L730.3 185.9 L719.7 187.9 L663.0 201.9 L625.7 213.3 L589.3 226.8 L556.7 241.4 L548.4 246.2 L544.3 250.1 L541.1 254.7 L533.4 271.0 L530.4 276.0 L517.0 291.7 L512.9 298.3 L511.4 302.7 L510.7 307.3 L510.8 330.0 L509.6 335.7 L507.6 342.3 L504.1 350.3 L497.0 364.0 L480.5 389.0 L477.2 394.7 L474.8 400.7 L468.5 422.0 L464.6 431.0 L459.3 439.0 L452.3 447.6 L431.0 467.8 L425.5 473.7 L409.8 496.3 L402.4 505.1 L396.0 510.8 L386.7 517.5 L379.0 521.9 L371.3 525.1 L356.7 529.0 L346.7 531.0 L313.0 531.5 L306.0 532.1 L300.7 533.1 L289.7 536.9 L281.0 540.6 L263.0 550.6 L254.0 556.3 L203.3 593.9 L170.0 622.4 L141.0 648.5 L114.4 675.0 L88.6 702.7 L62.4 735.0 L54.4 746.0 L42.7 758.7 L42.3 746.7 L42.3 114.3 L42.0 114.0 L42.0 106.7 L42.7 100.7 L44.0 94.3 L47.7 84.3 L50.3 79.3 L54.7 73.0 L58.7 68.3 L64.7 62.7 L72.7 57.0 L81.7 52.7 L92.0 49.7 L100.0 48.7 L107.3 48.7 L107.7 49.0 L887.3 49.0 L887.7 48.7 L895.0 48.7 L901.0 49.3 L907.3 50.7 L917.3 54.3 L922.3 57.0 L928.7 61.3 L933.3 65.3 L939.0 71.3 L944.7 79.3 L949.0 88.3 L952.0 98.7 L953.0 106.7 L953.0 114.0 L952.7 114.3 L952.7 697.7 L952.2 709.9 L936.3 705.4 L927.0 701.8 L896.3 684.5 L887.3 678.7 L868.0 662.9 L860.5 656.2 L852.1 645.7 L838.4 624.2 L833.9 620.5 L829.0 619.2 L824.3 619.9 L819.3 621.8 L812.3 625.8 L804.3 631.1 L793.6 640.2 L781.9 653.3 L774.6 664.3 L769.9 673.3 L766.9 680.3 L763.4 692.0 L762.4 704.7 L762.4 715.3 L762.9 721.3 L764.6 729.7 L767.0 737.7 L769.4 743.3 L781.5 764.0 L786.2 770.7 L798.2 784.3 L806.4 792.5 L879.7 856.3 L889.0 865.1 L912.2 891.0 L918.5 898.7 L922.6 905.0 L934.8 927.0 L937.6 931.1 L940.6 934.2 L952.2 943.8 L952.7 956.0 L953.0 1015.0 L952.0 1023.0 L949.0 1033.3 L944.7 1042.3 L939.0 1050.3Z" clip-rule="evenodd"/></clipPath><linearGradient id="esh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="ef" d="M158.5 458.0 L158.5 468.0 L159.6 477.3 L161.9 485.7 L166.9 500.0 L173.0 512.0 L179.8 523.6 L184.3 528.4 L186.4 529.6 L188.6 530.0 L190.3 529.8 L192.1 528.8 L194.4 525.2 L195.1 521.3 L196.6 505.0 L198.0 499.3 L200.0 494.7 L202.9 490.5 L206.4 487.2 L210.7 484.4 L215.0 482.6 L219.7 481.6 L225.0 481.2 L244.3 482.4 L319.7 499.8 L338.0 502.6 L348.7 502.8 L355.7 501.6 L362.7 499.2 L368.0 496.2 L373.2 492.0 L378.5 486.3 L382.5 480.3 L385.1 474.0 L386.3 467.7 L386.0 463.7 L385.1 460.0 L383.4 456.3 L381.0 452.7 L377.8 449.3 L374.0 446.1 L370.0 443.6 L365.7 441.6 L259.0 410.9 L232.7 405.8 L222.3 404.5 L210.7 405.0 L200.7 407.3 L188.7 411.8 L184.3 414.3 L180.4 417.2 L172.1 425.7 L165.5 435.7 L161.0 446.3 L159.4 452.3Z M184.5 350.3 L183.1 362.7 L183.1 370.3 L183.6 375.3 L184.8 378.9 L186.4 381.7 L188.7 383.9 L191.4 385.4 L194.3 386.1 L198.0 386.2 L213.7 383.9 L220.0 383.5 L232.7 384.4 L241.0 385.6 L333.7 413.8 L392.3 429.7 L399.7 430.4 L407.0 429.4 L415.7 426.5 L423.0 422.6 L428.4 417.9 L433.3 411.7 L436.9 404.7 L439.3 397.0 L439.6 392.7 L439.1 388.3 L437.7 383.7 L435.2 378.7 L432.5 374.8 L429.1 371.3 L425.3 368.4 L421.0 366.0 L393.7 354.8 L285.7 315.8 L274.3 312.1 L259.0 308.4 L248.0 307.5 L234.3 309.0 L221.0 312.5 L209.3 317.5 L201.1 323.5 L194.1 331.0 L187.9 341.0Z M226.9 262.0 L225.3 270.7 L225.6 278.0 L226.4 280.6 L227.8 282.9 L229.5 284.6 L231.8 286.0 L237.3 287.4 L261.7 289.5 L284.0 295.2 L416.7 345.4 L426.3 348.6 L436.0 350.1 L443.0 350.2 L450.0 348.8 L458.0 345.8 L465.0 341.4 L471.1 335.8 L475.0 330.0 L477.5 323.3 L478.4 317.7 L478.5 311.0 L477.9 305.7 L476.6 300.7 L474.4 296.0 L471.6 291.8 L467.9 288.0 L463.7 284.9 L455.0 280.4 L398.3 254.6 L337.0 228.9 L320.0 222.8 L311.0 220.0 L295.0 217.3 L279.7 217.3 L274.0 218.1 L269.0 219.3 L254.7 225.0 L249.7 227.9 L245.4 231.1 L240.9 235.4 L236.8 240.3 L231.4 249.3Z M317.5 184.3 L315.9 191.0 L316.3 196.6 L318.8 201.2 L323.1 204.6 L352.3 215.6 L445.7 258.9 L464.0 266.0 L471.3 267.4 L478.3 267.2 L485.3 265.6 L493.0 262.3 L499.0 258.1 L504.4 252.6 L507.9 247.0 L510.7 240.0 L511.6 235.7 L511.7 231.0 L511.1 226.3 L509.6 221.7 L507.5 217.7 L504.7 213.8 L501.2 210.2 L496.7 206.5 L487.3 200.7 L442.0 175.1 L406.0 158.0 L388.3 151.4 L378.0 149.4 L367.0 149.2 L355.7 151.4 L345.0 155.1 L336.0 160.6 L327.6 168.1 L321.7 175.7Z M430.7 134.7 L430.8 137.2 L432.1 140.0 L434.3 142.2 L437.1 143.9 L441.3 145.6 L461.3 151.3 L477.3 157.5 L483.3 160.4 L489.0 164.9 L499.8 176.8 L503.7 179.8 L507.7 182.2 L515.3 185.4 L528.3 189.8 L540.0 192.6 L548.3 193.9 L571.7 194.7 L588.0 193.3 L597.0 191.6 L677.7 169.9 L682.6 167.8 L685.9 165.7 L688.1 163.0 L689.0 159.9 L688.7 156.7 L686.9 153.0 L683.7 149.1 L679.3 144.9 L674.7 141.3 L670.0 138.5 L658.3 133.8 L642.3 130.5 L630.7 129.2 L611.3 130.1 L589.3 133.4 L584.7 133.4 L579.7 132.8 L572.0 130.8 L564.0 127.9 L525.3 109.5 L513.0 105.9 L504.3 104.3 L490.7 104.0 L482.3 104.4 L470.0 106.8 L462.0 109.3 L448.7 115.9 L440.4 121.4 L436.5 124.8 L433.4 128.4 L431.5 131.7Z M30.3 26.0 L19.3 37.0 L15.0 42.7 L11.0 49.0 L5.3 61.0 L2.7 69.3 L1.0 77.0 L0.7 81.0 L0.0 81.7 L0.0 1040.0 L0.7 1040.7 L1.0 1044.7 L2.7 1052.3 L7.0 1064.7 L12.0 1074.3 L19.3 1084.7 L30.3 1095.7 L36.0 1100.0 L42.3 1104.0 L50.3 1108.0 L60.3 1111.7 L70.3 1114.0 L79.0 1115.0 L916.0 1115.0 L928.0 1113.3 L940.7 1109.7 L952.7 1104.0 L959.0 1100.0 L964.7 1095.7 L975.7 1084.7 L980.0 1079.0 L984.0 1072.7 L988.0 1064.7 L991.7 1054.7 L994.0 1044.7 L995.0 1036.0 L995.0 85.7 L993.3 73.7 L989.7 61.0 L984.0 49.0 L980.0 42.7 L975.7 37.0 L964.7 26.0 L959.0 21.7 L952.7 17.7 L944.7 13.7 L934.7 10.0 L924.7 7.7 L916.0 6.7 L79.0 6.7 L67.0 8.3 L54.3 12.0 L42.3 17.7 L36.0 21.7Z M58.7 1053.3 L52.7 1046.0 L47.7 1037.3 L44.0 1027.3 L42.3 1018.7 L42.0 1007.7 L42.3 1007.3 L42.3 905.7 L42.7 893.4 L54.9 883.9 L59.1 879.5 L63.2 873.0 L74.4 852.0 L82.8 839.7 L98.1 819.0 L116.8 799.1 L138.7 779.6 L175.7 752.1 L210.3 731.2 L241.0 715.3 L253.3 709.5 L302.7 688.5 L415.3 646.0 L461.0 625.5 L509.3 598.9 L515.2 597.1 L517.5 597.4 L519.1 598.3 L519.9 599.6 L520.0 601.2 L518.3 605.3 L514.2 610.3 L504.5 620.6 L495.3 628.7 L467.0 650.4 L424.3 676.0 L356.3 711.7 L325.0 729.9 L275.3 764.3 L249.7 784.8 L240.8 792.8 L210.1 824.7 L191.1 848.7 L184.0 858.3 L172.1 877.0 L166.8 886.3 L150.3 920.0 L140.1 942.0 L135.5 954.3 L129.8 974.0 L127.8 982.7 L119.8 1033.3 L116.0 1072.4 L100.0 1073.0 L94.0 1072.3 L87.7 1071.0 L77.7 1067.3 L72.7 1064.7 L64.7 1059.0Z M930.3 1059.0 L926.0 1062.3 L917.3 1067.3 L906.0 1071.3 L895.0 1073.0 L873.0 1072.3 L864.3 1059.0 L857.8 1051.3 L742.4 935.7 L709.1 898.7 L703.4 891.3 L693.7 876.7 L681.3 856.0 L673.2 839.7 L666.7 821.7 L660.3 795.0 L658.8 784.7 L659.0 766.3 L662.4 745.7 L662.6 741.1 L662.1 739.1 L661.1 737.6 L659.5 736.6 L657.5 736.4 L652.7 737.6 L645.0 741.3 L631.7 749.5 L623.0 755.4 L600.4 774.3 L582.3 793.3 L576.4 801.0 L567.8 813.7 L554.1 838.0 L547.0 854.3 L540.2 876.3 L536.2 897.7 L535.4 908.0 L535.5 938.3 L538.8 968.3 L544.2 990.3 L551.4 1012.7 L570.8 1058.0 L577.9 1072.3 L565.7 1072.7 L393.7 1072.7 L381.5 1072.3 L378.9 1057.3 L373.2 1016.7 L372.8 1010.0 L373.6 975.3 L374.5 965.0 L379.6 932.3 L384.7 910.0 L387.9 899.7 L397.8 871.3 L414.9 836.0 L420.5 826.7 L434.9 805.0 L450.9 784.3 L457.6 776.4 L477.7 757.1 L495.0 741.9 L504.7 735.1 L532.7 717.6 L571.3 698.7 L643.0 672.5 L689.3 652.6 L700.3 647.4 L723.7 634.9 L781.7 597.4 L790.7 592.0 L810.7 582.1 L846.7 567.6 L853.7 564.2 L858.6 560.7 L862.8 556.8 L866.2 552.3 L868.7 547.7 L871.0 540.3 L872.1 532.7 L871.6 523.7 L870.1 515.7 L867.4 509.0 L863.9 503.5 L859.2 499.2 L854.0 496.4 L849.0 495.2 L842.7 494.8 L836.3 495.3 L825.7 496.9 L817.0 498.7 L768.4 511.4 L765.5 511.4 L763.3 510.8 L761.8 509.7 L761.2 508.0 L761.3 506.3 L762.3 504.2 L765.8 500.5 L772.3 496.3 L785.7 489.0 L803.0 481.3 L842.0 469.5 L849.3 465.6 L855.0 460.5 L859.2 454.3 L862.8 446.7 L864.5 439.7 L865.0 432.3 L863.7 424.0 L861.1 415.3 L857.4 408.4 L852.9 402.8 L847.3 398.4 L840.3 394.7 L832.7 392.6 L826.0 392.1 L819.3 393.0 L796.0 397.6 L736.3 412.1 L733.1 412.5 L730.4 412.2 L728.5 411.1 L727.7 409.5 L727.8 407.6 L728.9 405.6 L733.4 401.5 L740.3 397.4 L757.7 388.6 L790.3 376.4 L822.0 367.9 L827.9 365.1 L832.4 361.5 L836.4 356.3 L839.3 350.0 L841.4 341.7 L842.0 334.3 L841.0 327.0 L838.4 318.0 L835.0 310.7 L830.6 304.1 L826.9 300.0 L822.7 296.4 L818.0 293.3 L813.0 290.9 L809.0 289.5 L804.7 288.7 L792.3 288.4 L781.7 289.4 L753.0 293.8 L686.0 311.1 L682.8 311.5 L680.4 311.2 L678.8 310.4 L677.9 309.0 L677.9 307.2 L678.8 305.3 L683.1 301.3 L701.3 291.0 L711.7 285.7 L740.0 275.6 L786.3 264.5 L793.2 261.1 L796.0 258.9 L798.6 255.9 L800.6 252.7 L802.1 249.0 L803.3 241.0 L802.4 227.0 L801.2 221.7 L799.6 217.3 L793.7 207.7 L785.9 199.0 L777.3 192.6 L768.0 188.2 L759.0 185.9 L749.0 184.8 L741.3 184.8 L730.3 185.9 L719.7 187.9 L663.0 201.9 L625.7 213.3 L589.3 226.8 L556.7 241.4 L548.4 246.2 L544.3 250.1 L541.1 254.7 L533.4 271.0 L530.4 276.0 L517.0 291.7 L512.9 298.3 L511.4 302.7 L510.7 307.3 L510.8 330.0 L509.6 335.7 L507.6 342.3 L504.1 350.3 L497.0 364.0 L480.5 389.0 L477.2 394.7 L474.8 400.7 L468.5 422.0 L464.6 431.0 L459.3 439.0 L452.3 447.6 L431.0 467.8 L425.5 473.7 L409.8 496.3 L402.4 505.1 L396.0 510.8 L386.7 517.5 L379.0 521.9 L371.3 525.1 L356.7 529.0 L346.7 531.0 L313.0 531.5 L306.0 532.1 L300.7 533.1 L289.7 536.9 L281.0 540.6 L263.0 550.6 L254.0 556.3 L203.3 593.9 L170.0 622.4 L141.0 648.5 L114.4 675.0 L88.6 702.7 L62.4 735.0 L54.4 746.0 L42.7 758.7 L42.3 746.7 L42.3 114.3 L42.0 114.0 L42.0 106.7 L42.7 100.7 L44.0 94.3 L47.7 84.3 L50.3 79.3 L54.7 73.0 L58.7 68.3 L64.7 62.7 L72.7 57.0 L81.7 52.7 L92.0 49.7 L100.0 48.7 L107.3 48.7 L107.7 49.0 L887.3 49.0 L887.7 48.7 L895.0 48.7 L901.0 49.3 L907.3 50.7 L917.3 54.3 L922.3 57.0 L928.7 61.3 L933.3 65.3 L939.0 71.3 L944.7 79.3 L949.0 88.3 L952.0 98.7 L953.0 106.7 L953.0 114.0 L952.7 114.3 L952.7 697.7 L952.2 709.9 L936.3 705.4 L927.0 701.8 L896.3 684.5 L887.3 678.7 L868.0 662.9 L860.5 656.2 L852.1 645.7 L838.4 624.2 L833.9 620.5 L829.0 619.2 L824.3 619.9 L819.3 621.8 L812.3 625.8 L804.3 631.1 L793.6 640.2 L781.9 653.3 L774.6 664.3 L769.9 673.3 L766.9 680.3 L763.4 692.0 L762.4 704.7 L762.4 715.3 L762.9 721.3 L764.6 729.7 L767.0 737.7 L769.4 743.3 L781.5 764.0 L786.2 770.7 L798.2 784.3 L806.4 792.5 L879.7 856.3 L889.0 865.1 L912.2 891.0 L918.5 898.7 L922.6 905.0 L934.8 927.0 L937.6 931.1 L940.6 934.2 L952.2 943.8 L952.7 956.0 L953.0 1015.0 L952.0 1023.0 L949.0 1033.3 L944.7 1042.3 L939.0 1050.3Z" fill="url(#emg)" fill-rule="evenodd"/><g clip-path="url(#ech)"><rect class="esh" x="-500" y="-100" width="360" height="1400" fill="url(#esh)" transform="skewX(-20)"/></g></svg></div>
+<h1 class="wm2" id="h1"><span class="w1">MOGUL</span><span class="w2"><i></i><b>GROUP</b><i></i></span></h1>
+</div>
+<p class="tagl rv">Put your busywork on autopilot.</p>
+
+<div class="ctas rv"><a class="pill p-w" href="https://mogulai.ca/booking">Book your free AI demo</a><a class="pill p-g" href="#demo">See workflows</a></div>
+</div>
+</section>
+
+<style>
+.wfx{padding:clamp(60px,8vw,100px) 0}
+.wfx .grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(30px,6vw,80px);align-items:center;margin-top:36px}
+.wl{list-style:none;display:grid;gap:8px}
+.wl button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:2px 16px;width:100%;padding:18px 20px;border-radius:20px;border:1px solid transparent;cursor:pointer;position:relative;overflow:hidden;transition:background .3s,border-color .3s}
+.wl button:hover{background:rgba(255,255,255,.04)}
+.wl button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.wl h3{font-size:20px;font-weight:500;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
+.wl p{grid-column:1;font-size:14.5px;color:var(--mute);transition:color .3s}
+.wl .ic{grid-column:2;grid-row:1/3;display:flex;gap:5px;align-self:center;opacity:.45;transition:opacity .3s}
+.wl .ic i{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:rgba(255,255,255,.08)}.wl .ic i.br,.fn .a.br{background:#fff}
+.wl .ic i.ai{background:linear-gradient(135deg,var(--mint),var(--lime))}
+.wl .bar{position:absolute;left:20px;right:20px;bottom:0;height:2px;background:rgba(255,255,255,.08);border-radius:2px;opacity:0}
+.wl .bar b{display:block;height:100%;width:0;background:var(--mint);border-radius:2px}
+.wl button[aria-selected=true]{background:var(--glass);border-color:var(--gl)}
+.wl button[aria-selected=true] h3{color:var(--fg)}
+.wl button[aria-selected=true] p{color:var(--soft)}
+.wl button[aria-selected=true] .ic{opacity:1}
+.wl button[aria-selected=true] .bar{opacity:1}
+.wl button[aria-selected=true] .bar b{animation:wbar var(--dur) linear forwards}
+.wfx.paused .wl .bar b{animation-play-state:paused}
+@keyframes wbar{to{width:100%}}
+.wfx .ph{margin:0 auto;transform:none;opacity:1;width:300px}
+.mini{position:absolute;top:9%;left:0;right:0;text-align:center}
+.mini small{font-size:12px;font-weight:600;opacity:.85}
+.mini b{display:block;font-size:44px;font-weight:700;line-height:1;opacity:.92}
+.feed{position:absolute;left:3.5%;right:3.5%;top:25%;bottom:14%;display:flex;flex-direction:column;justify-content:flex-start;gap:7px;overflow:hidden}
+.fn{flex:none;display:grid;grid-template-columns:30px 1fr;gap:0 9px;padding:10px 11px;border-radius:18px;background:rgba(40,46,45,.55);backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);font-size:11.5px;line-height:1.3;text-align:left;animation:fin .6s cubic-bezier(.3,1.3,.5,1) both;transition:opacity .4s,transform .4s}
+.fn .a{grid-row:span 2;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#1d2422;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2)}
+.fn .a.ai{background:linear-gradient(135deg,var(--mint),var(--lime))}
+.fn .t{display:flex;gap:6px;font-weight:600;font-size:12px}
+.fn .t em{margin-left:auto;font-style:normal;font-weight:400;opacity:.55;font-size:10.5px}
+.fn .t s{text-decoration:none;font-weight:400;opacity:.6}
+.fn .bd{opacity:.9}
+.fn.done{background:rgba(94,242,200,.22);box-shadow:inset 0 0 0 1px rgba(94,242,200,.45)}
+.fn.old{opacity:.55;transform:scale(.97)}
+@keyframes fin{from{opacity:0;transform:translateY(-22px) scale(.94)}}
+@media (max-width:820px){.wfx .grid{grid-template-columns:1fr;gap:18px;margin-top:22px}.wfx .ph{width:min(250px,64vw)}.fn .t s{display:none}
+ .wl{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*clamp(18px,4vw,32px));padding:2px clamp(18px,4vw,32px) 4px;scroll-snap-type:x mandatory}
+ .wl::-webkit-scrollbar{display:none}
+ .wl li{flex:none;scroll-snap-align:start}
+ .wl button{display:flex;align-items:center;gap:8px;width:auto;padding:10px 16px;border-radius:999px;border:1px solid var(--gl);background:var(--glass)}
+ .wl h3{font-size:15px;white-space:nowrap;color:var(--soft)}
+ .wl .ic{display:none}.wl .bar{left:14px;right:14px;bottom:4px}
+ .wl button[aria-selected=true]{background:var(--fg)!important;border-color:var(--fg)!important}
+ .wl button[aria-selected=true] h3{color:#0a0b0c}
+ .wl button[aria-selected=true] .bar{background:rgba(0,0,0,.12)}.wl button[aria-selected=true] .bar b{background:#0a0b0c}}
+</style>
+<section class="wfx" id="demo">
+<div class="wrap">
+<h2 class="h2 rv">Whole workflows. <i>On autopilot.</i></h2>
+<div class="grid">
+<ul class="wl rv" id="wl" role="tablist" aria-label="Workflows"></ul>
+<div class="ph rv" role="img" aria-label="Phone showing each step of the selected workflow as it happens">
+<span class="btn ac"></span><span class="btn v1"></span><span class="btn v2"></span><span class="btn pw"></span>
+<div class="bz"><div class="scr">
+<div class="sb"><span id="sbt">9:41</span><span class="ic"><svg width="17" height="11" viewBox="0 0 17 11" fill="#fff"><rect x="0" y="7" width="3" height="4" rx=".8"/><rect x="4.5" y="5" width="3" height="6" rx=".8"/><rect x="9" y="2.5" width="3" height="8.5" rx=".8"/><rect x="13.5" y="0" width="3" height="11" rx=".8"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="#fff" stroke-opacity=".45"/><rect x="2" y="2" width="16" height="8" rx="2" fill="#fff"/></svg></span></div>
+<div class="isl" id="isl"></div>
+<div class="mini"><small id="dt">Monday</small><b id="clk">9:41</b></div>
+<div class="feed" id="feed" aria-live="polite"></div>
+<span class="hb" aria-hidden="true"></span>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.av{padding:clamp(70px,9vw,120px) 0;padding-top:clamp(108px,11vw,150px);position:relative;isolation:isolate}
+.avx{position:relative;display:inline-flex;align-items:center;gap:.12em;background:linear-gradient(100deg,#2dd4bf 0%,#5ef2c8 25%,#d9fff4 45%,#5ef2c8 60%,#2dd4bf 80%,#5ef2c8 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:avsh 5s linear infinite;filter:drop-shadow(0 0 22px rgba(45,212,191,.45))}
+.avh{width:.62em;height:.62em;fill:#ff8fa3;filter:drop-shadow(0 0 10px rgba(255,143,163,.7));animation:avbt 1.25s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes avsh{to{background-position:-220% 0}}
+@keyframes avbt{0%,100%{transform:scale(1)}14%{transform:scale(1.22)}28%{transform:scale(1)}42%{transform:scale(1.14)}60%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.avx,.avh{animation:none}}
+#ecg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.av .hp{position:absolute;z-index:3;pointer-events:none;color:#2dd4bf;transform:translate(-50%,-50%);animation:hp .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes hp{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}45%{transform:translate(-50%,-50%) scale(.95)}60%{transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-90%) scale(1)}}
+.av .lead{color:var(--soft);font-size:clamp(16px,1.6vw,19px);max-width:56ch;margin-top:14px}
+.av .cta2{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.tl2{height:44px;padding:0 20px;border-radius:999px;background:#2dd4bf;color:#05201c;font-weight:600;font-size:15px;display:inline-flex;align-items:center}
+.tl2:hover{background:#5ee6d2}
+/* app window */
+.stagea{position:relative;margin-top:44px;perspective:2000px}
+.win{position:relative;border-radius:18px;overflow:hidden;background:#f6fbfa;color:#10201e;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 60px 140px rgba(0,0,0,.55),0 0 120px rgba(45,212,191,.15);font-size:12.5px;transform:rotateX(8deg) translateY(30px);opacity:0;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),opacity 1s}
+.stagea.in .win{transform:none;opacity:1}
+.wbar{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;background:#e9f2f0;border-bottom:1px solid #dbe8e5}
+.wbar b{width:11px;height:11px;border-radius:50%;background:#d3dedb}
+.wbar b:nth-child(1){background:#ff6159}.wbar b:nth-child(2){background:#ffbd2e}.wbar b:nth-child(3){background:#28c941}
+.url{margin:0 auto;padding:4px 40px;border-radius:7px;background:#fff;color:#4a5d5a;font-size:11.5px;border:1px solid #dbe8e5}
+.app{display:grid;grid-template-columns:190px minmax(0,1fr) 250px;min-height:480px}
+.side{background:#fff;border-right:1px solid #e3efec;padding:16px 12px;display:flex;flex-direction:column;gap:3px}
+.brand{display:flex;align-items:center;gap:6px;padding:0 8px 16px}
+.ita{font-family:Italiana,serif;font-size:24px;line-height:1;color:#1a1a1a}
+.brand i{width:26px;height:26px;border-radius:8px;background:#0f766e;display:grid;place-items:center}
+.ni{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;color:#4a5d5a;font-weight:500}
+.ni.on{background:#d5f8f1;color:#0f766e}
+.ni em{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:700;background:#ff5d5d;color:#fff;border-radius:999px;padding:1px 7px;transition:all .4s}
+.ni em.ok{background:#2dd4bf}
+.side .org{margin-top:auto;padding:10px;border-radius:10px;background:#f3f8f7;font-size:11px;color:#4a5d5a}
+.side .org b{display:block;color:#10201e;font-size:12px}
+.main{padding:16px 18px;min-width:0}
+.mh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.mh h4{font-size:16px;font-weight:700;letter-spacing:-.02em}
+.mh small{color:#4a5d5a}
+.seg{display:flex;background:#e9f2f0;border-radius:8px;padding:2px;margin-left:auto}
+.seg span{padding:4px 10px;border-radius:6px;color:#4a5d5a;font-size:11.5px}.seg span.on{background:#fff;color:#10201e;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.aib{font-size:11px;font-weight:600;color:#0f766e;background:#d5f8f1;border-radius:999px;padding:4px 10px}
+.run{font:inherit;font-size:12px;font-weight:600;border:0;border-radius:8px;padding:7px 12px;background:#10201e;color:#fff;cursor:pointer}
+.run:hover{background:#0f766e}
+.gridw{position:relative;overflow:hidden;border-radius:12px}
+.gh,.gr{display:grid;grid-template-columns:118px repeat(5,minmax(0,1fr));gap:6px}
+.gh span{font-size:11px;color:#4a5d5a;padding:0 0 6px 4px}.gh em{font-style:normal;color:#10201e;font-weight:600;margin-left:4px}
+.gr{margin-top:6px}
+.who{display:flex;align-items:center;gap:8px;min-width:0}
+.who i{width:28px;height:28px;flex:none;border-radius:50%;background:#d5f8f1;color:#0f766e;font-style:normal;font-size:10.5px;font-weight:700;display:grid;place-items:center}
+.who span{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.who small{display:block;font-weight:400;color:#4a5d5a;font-size:10.5px}
+.c{border-radius:9px;padding:7px 8px;background:#e6faf6;border:1px solid #bdeee4;color:#0f5f58;line-height:1.25;font-size:11px;min-height:44px;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .5s cubic-bezier(.3,1.4,.5,1),background .4s,border-color .4s,color .4s;transition-delay:calc(var(--i)*30ms + .4s)}
+.c b{display:block;font-weight:700;color:#10201e;font-size:11px}
+.c.e{background:transparent;border:1px dashed #e3efec;opacity:1;transform:none}
+.c.off{background:#fbe6d8;border-color:#f7c6a8;color:#a25a2e}
+.c.night{background:#e7e9ff;border-color:#c9cefa;color:#4b55b0}
+.c.bad.flag{background:#ffe3e3;border-color:#ff8f8f;color:#b42323;box-shadow:0 0 0 3px rgba(255,93,93,.18)}
+.c.warn.flag{background:#fbf8d5;border-color:#ebe37a;color:#7a7212}
+.c.fixed{background:#e6faf6!important;border-color:#2dd4bf!important;color:#0f5f58!important;box-shadow:0 0 0 3px rgba(45,212,191,.25)!important}
+.stagea.in .c{opacity:1;transform:none}
+.scan{position:absolute;top:0;bottom:0;left:-30%;width:30%;background:linear-gradient(90deg,transparent,rgba(45,212,191,.25),transparent);pointer-events:none;opacity:0}
+.scan.go{animation:scan 1.3s ease-in-out}
+@keyframes scan{0%{left:-30%;opacity:1}100%{left:110%;opacity:1}}
+.rp{background:#fff;border-left:1px solid #e3efec;padding:16px 14px;display:flex;flex-direction:column;gap:10px}
+.rp h5{font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px}
+.rp h5 span{font-size:11px;font-weight:500;color:#4a5d5a;margin-left:auto}
+.ci{border-radius:12px;border:1px solid #e3efec;padding:11px 12px;opacity:0;transform:translateX(12px);transition:all .5s cubic-bezier(.2,.8,.2,1)}
+.ci.show{opacity:1;transform:none}
+.ci small{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#d23b3b}
+.ci.w small{color:#8a8115}
+.ci b{display:block;font-size:12.5px;margin:3px 0}
+.ci p{font-size:11px;color:#4a5d5a}
+.ci button{margin-top:8px;font:inherit;font-size:11.5px;font-weight:600;border:0;border-radius:7px;padding:6px 10px;background:#0f766e;color:#fff;cursor:pointer}
+.ci.done{border-color:#bdeee4;background:#f3fdfb}.ci.done small{color:#0f766e}.ci.done button{background:#d5f8f1;color:#0f766e;cursor:default}
+.allgood{margin-top:auto;font-size:11.5px;color:#4a5d5a;text-align:center;padding:10px;border-radius:10px;background:#f3f8f7}
+/* staff phone */
+.sp{position:absolute;left:-30px;bottom:-56px;width:180px;border-radius:34px;padding:5px;background:linear-gradient(135deg,#6f7377,#2b2d30 40%,#5a5e62 60%,#2b2d30);box-shadow:0 40px 90px rgba(0,0,0,.55);opacity:0;transform:translateY(60px);transition:all 1.1s cubic-bezier(.2,.8,.2,1) .6s}
+.stagea.in .sp{opacity:1;transform:none}
+.sp .in{border-radius:30px;background:#f6fbfa;color:#10201e;overflow:hidden;padding:30px 12px 14px;position:relative;font-size:11px}
+.sp .isl2{position:absolute;top:9px;left:50%;width:60px;height:16px;margin-left:-30px;border-radius:10px;background:#000}
+.sp h6{font-size:15px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+.ms{display:flex;gap:8px;align-items:center;padding:8px;border-radius:10px;background:#fff;border:1px solid #e3efec;margin-top:6px}
+.ms i{width:30px;flex:none;text-align:center;font-style:normal;font-size:9.5px;color:#4a5d5a;line-height:1.1}.ms i b{display:block;font-size:13px;color:#10201e}
+.ms span b{display:block;font-size:11px}.ms span{color:#4a5d5a;font-size:10px}
+.ms.mint{background:#d5f8f1;border-color:#a6f0e2}
+.pn{margin-top:8px;padding:8px 9px;border-radius:10px;background:#10201e;color:#fff;font-size:10.5px;opacity:0;transform:translateY(-6px);transition:all .5s}
+.pn.show{opacity:1;transform:none}
+.avs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:70px}
+.avs>*{padding:22px 24px;border-radius:22px;background:var(--glass);border:1px solid var(--gl);display:flex;flex-direction:column;gap:4px;transition:border-color .3s,transform .3s}
+.avs>a:hover{border-color:rgba(45,212,191,.4);transform:translateY(-3px)}
+.avs .s{font-size:12px;display:flex;align-items:center;gap:6px;color:#2dd4bf;margin-bottom:10px}
+.avs .s i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.avs .soon .s{color:var(--lime)}.avs .nx{border-style:dashed}.avs .nx .s{color:var(--mute)}
+.avlogo{align-items:center!important;justify-content:center!important;background:linear-gradient(150deg,rgba(45,212,191,.16),rgba(255,255,255,.03))!important;border-color:rgba(45,212,191,.35)!important}
+.avt2{display:flex;align-items:center;gap:8px;font-family:Italiana,serif;font-size:46px;font-weight:400;letter-spacing:0;color:#fff;line-height:1}
+.avt2>i{width:54px;height:54px;border-radius:16px;background:#0f766e;display:grid;place-items:center;box-shadow:0 10px 30px rgba(15,118,110,.45)}
+.avs h4{font-size:19px;font-weight:500;letter-spacing:-.02em}
+.avs p{font-size:14px;color:var(--soft)}
+@media (max-width:1000px){.app{grid-template-columns:minmax(0,1fr) 220px}.side{display:none}.sp{display:none}}
+@media (max-width:700px){.app{grid-template-columns:1fr}.rp{border-left:0;border-top:1px solid #e3efec}.allgood{display:none}.gh,.gr{grid-template-columns:44px repeat(5,minmax(0,1fr));gap:4px}.who span{display:none}.c{font-size:0;padding:5px;min-height:34px}.c b{font-size:8.5px}.seg{display:none}.url{padding:4px 14px}.avs{grid-template-columns:1fr;margin-top:30px}.mh{gap:6px}}
+@media (prefers-reduced-motion:reduce){.win,.sp,.c,.ci{transition:none}}
+</style>
+<section class="av" id="group"><canvas id="ecg" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2 class="h2 rv">Our first venture: <span class="avx">Availio<svg class="avh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.6 6.7 4.6c2.2 0 3.7 1.2 5.3 3.2 1.6-2 3.1-3.2 5.3-3.2 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></span></h2>
+<p class="lead rv">AI scheduling for clinical staff.</p>
+<div class="cta2 rv"><a class="tl2" href="https://availio.ca">Visit availio.ca <i data-lucide="arrow-right" class="lic" style="width:16px;height:16px"></i></a></div>
+<div class="stagea" id="stagea">
+<div class="win" role="img" aria-label="The Availio app: a weekly Emergency department schedule, a conflict check that flags an overlapping shift, and a staff phone app">
+<div class="wbar"><b></b><b></b><b></b><span class="url">availio.ca</span></div>
+<div class="app">
+<aside class="side"><div class="brand"><span class="ita">Availio</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><span class="ni on"><i data-lucide="calendar-days" class="lic" style="width:16px;height:16px"></i>Schedule</span><span class="ni"><i data-lucide="users" class="lic" style="width:16px;height:16px"></i>Staff</span><span class="ni"><i data-lucide="triangle-alert" class="lic" style="width:16px;height:16px"></i>Conflicts<em id=cbadge>2</em></span><span class="ni"><i data-lucide="list-checks" class="lic" style="width:16px;height:16px"></i>Tasks</span><span class="ni"><i data-lucide="clock" class="lic" style="width:16px;height:16px"></i>Time off</span><div class="org"><b>Downtown Clinic</b>4 departments · 86 staff</div></aside>
+<div class="main">
+<div class="mh"><h4>Emergency</h4><small>Week of June 1</small><span class="aib">AI built</span><div class="seg"><span>Day</span><span class="on">Week</span><span>Month</span></div><button class="run" type="button" id="runck">Run conflict check</button></div>
+<div class="gridw"><div class="gh"><span>Staff</span><span>Mon<em>1</em></span><span>Tue<em>2</em></span><span>Wed<em>3</em></span><span>Thu<em>4</em></span><span>Fri<em>5</em></span></div><div class="gr"><span class="who"><i>SM</i><span>S. Martin<small>RN</small></span></span><span class="c " style="--i:0"><b>8:00–16:00</b>Emergency</span><span class="c bad" style="--i:1" id=badcell><b>10:00–18:00</b>Emergency</span><span class="c " style="--i:2"><b>8:00–16:00</b>Emergency</span><span class="c off" style="--i:3">Time off</span><span class="c " style="--i:4"><b>8:00–16:00</b>Emergency</span></div><div class="gr"><span class="who"><i>JR</i><span>Dr. Ross<small>MD</small></span></span><span class="c " style="--i:5"><b>8:00–16:00</b>Cardiology</span><span class="c warn" style="--i:6"><b>14:00–22:00</b>North Hosp.</span><span class="c " style="--i:7"><b>8:00–16:00</b>Cardiology</span><span class="c " style="--i:8"><b>8:00–16:00</b>Cardiology</span><span class="c e"></span></div><div class="gr"><span class="who"><i>AK</i><span>A. Khan<small>RN</small></span></span><span class="c night" style="--i:10"><b>22:00–6:00</b>Overnight</span><span class="c e"></span><span class="c " style="--i:12"><b>9:00–17:00</b>Radiology</span><span class="c " style="--i:13"><b>9:00–17:00</b>Radiology</span><span class="c " style="--i:14"><b>9:00–17:00</b>Radiology</span></div><div class="gr"><span class="who"><i>LP</i><span>L. Patel<small>RN</small></span></span><span class="c " style="--i:15"><b>7:00–15:00</b>Emergency</span><span class="c " style="--i:16"><b>7:00–15:00</b>Emergency</span><span class="c e"></span><span class="c " style="--i:18"><b>7:00–15:00</b>Emergency</span><span class="c " style="--i:19"><b>7:00–15:00</b>Emergency</span></div><div class="gr"><span class="who"><i>MC</i><span>M. Chen<small>PA</small></span></span><span class="c e"></span><span class="c " style="--i:21"><b>12:00–20:00</b>Emergency</span><span class="c " style="--i:22"><b>12:00–20:00</b>Emergency</span><span class="c e"></span><span class="c " style="--i:24"><b>12:00–20:00</b>Emergency</span></div><div class="scan" id="scan"></div></div>
+</div>
+<div class="rp"><h5>Conflicts<span id="ccount">Not checked</span></h5>
+<div class="ci" id="ci1"><small>Conflict</small><b>2 overlapping shifts</b><p>S. Martin · 8:00–16:00 and 10:00–18:00, same team</p><button type="button" id="fix1">Resolve</button></div>
+<div class="ci w" id="ci2"><small>Booked elsewhere</small><b>Dr. Ross is at North Hospital</b><p>Already scheduled Tue · Emergency</p><button type="button" id="fix2">Resolve</button></div>
+<div class="allgood" id="allg">Click a flagged shift to fix it</div>
+</div>
+</div>
+</div>
+<div class="sp" aria-hidden="true"><div class="in"><span class="isl2"></span><h6>My shifts</h6>
+<div class="ms mint"><i>TUE<b>2</b></i><span><b>8:00–16:00</b>Emergency</span></div>
+<div class="ms"><i>WED<b>3</b></i><span><b>8:00–16:00</b>Emergency</span></div>
+<div class="ms"><i>FRI<b>5</b></i><span><b>8:00–16:00</b>Emergency</span></div>
+<div class="pn" id="pn"><i data-lucide="circle-check" class="lic" style="width:12px;height:12px;color:#2dd4bf;margin-right:4px"></i>Tuesday updated. Overlap fixed.</div>
+</div></div>
+</div>
+<div class="avs">
+<a class="rv avlogo" href="https://availio.ca" aria-label="Availio"><span class="avt2">Availio<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#73edda" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span></a>
+<div class="soon rv"><span class="s"><i></i>Coming soon</span><h4>Availio Dine</h4></div>
+<div class="soon rv"><span class="s"><i></i>Coming soon</span><h4>New ventures</h4></div>
+</div>
+</div>
+</section>
+
+
+<style>
+.end{min-height:60svh;display:grid;place-items:center;text-align:center;padding:100px 0 60px}
+.end .mk{width:76px;height:76px;border-radius:22px;background:var(--fg);display:grid;place-items:center;margin:0 auto 22px;box-shadow:0 20px 60px rgba(94,242,200,.15)}
+.end h2{font-size:clamp(38px,6vw,68px);font-weight:500;letter-spacing:-.05em;line-height:1}
+.end p{color:var(--soft);margin:14px auto 26px;max-width:40ch}
+.end .ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.end .ct{margin-top:26px;font-size:13px;color:var(--mute);display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.end .ct a:hover{color:var(--fg)}
+.warn{margin-top:18px;font-size:11.5px;color:var(--mute);max-width:52ch;margin-left:auto;margin-right:auto}
+.warn a{text-decoration:underline}
+footer{border-top:1px solid var(--gl);padding:18px 0 26px;font-size:12px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:700px){.app{min-height:0}.rp{min-height:0}.end{min-height:0;padding:56px 0 48px}.av{padding-bottom:40px}.avs{margin-top:34px}}
+@media (max-width:480px){.hero .ctas{flex-direction:column;align-items:stretch;width:100%;max-width:340px;margin-left:auto;margin-right:auto}.hero .ctas a{justify-content:center;text-align:center}.wfx .ph{width:min(232px,62vw)}footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:6px}}
+</style>
+<section class="end">
+<div class="wrap">
+<h2 class="bw" id="eh"></h2>
+<p class="rv">Live in 5–7 days.</p>
+<div class="ctas rv"><a class="pill p-w" href="https://mogulai.ca/booking">Book a call</a></div>
+</div>
+</section>
+<footer><div class="wrap"><span>© 2025 Mogul Group</span><span><a href="mailto:team@mogulai.ca">team@mogulai.ca</a> · <a href="tel:+14389283560">438-928-3560</a></span></div></footer>
+
+<script>{
+/* loader */
+{const L=document.getElementById('ld'),emb=document.querySelector('.emb'),RMz=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const go=()=>window.dispatchEvent(new Event('mogul:open'));
+ if(RMz||!emb){L.remove();setTimeout(go,0)}
+ else{
+  emb.classList.add('wait');
+  const s=L.querySelector('svg');let done=false,T=[];
+  /* rising sparks, like Tiramani's steam */
+  const cv=document.createElement('canvas');cv.className='ldp';L.insertBefore(cv,s);const x=cv.getContext('2d');let W,H,P=[],raf;
+  const sz=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};sz();
+  /* soft mist sprite (like Tiramani's steam) */
+  const SP=document.createElement('canvas');SP.width=SP.height=128;{const g=SP.getContext('2d'),rg=g.createRadialGradient(64,64,0,64,64,64);rg.addColorStop(0,'rgba(190,255,235,.5)');rg.addColorStop(.45,'rgba(150,240,210,.18)');rg.addColorStop(1,'rgba(150,240,210,0)');g.fillStyle=rg;g.fillRect(0,0,128,128)}
+  let last=0;
+  const tick=t=>{x.clearRect(0,0,W,H);const r=s.getBoundingClientRect();
+   if(L.classList.contains('on')&&!L.classList.contains('go')&&t-last>55&&P.length<26){last=t;P.push({x:r.left+r.width*(.3+Math.random()*.4),y:r.top+r.height*.2,vx:(Math.random()-.5)*.25,vy:-(.45+Math.random()*.4),l:0,m:110+Math.random()*60,s:40+Math.random()*30,ph:Math.random()*6})}
+   P=P.filter(p=>p.l<p.m);P.forEach(p=>{p.l++;const k=p.l/p.m;p.x+=p.vx+Math.sin(p.l/22+p.ph)*.35;p.y+=p.vy;const sz=p.s*(1+k*1.6),a=Math.sin(k*Math.PI)*.55;x.globalAlpha=a;x.drawImage(SP,p.x-sz/2,p.y-sz/2,sz,sz)});x.globalAlpha=1;
+   raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick);
+  const finish=()=>{if(done)return;done=true;T.forEach(clearTimeout);emb.classList.remove('wait');emb.classList.add('arrive');L.classList.add('out');setTimeout(()=>{cancelAnimationFrame(raf);L.remove()},240)};
+  L.addEventListener('pointerdown',finish);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>L.classList.add('on')));
+  T.push(setTimeout(()=>{ /* fly into the logo's exact spot */
+   const a=s.getBoundingClientRect(),b=emb.querySelector('svg').getBoundingClientRect();
+   s.style.transform=`translate(${(b.left+b.width/2)-(a.left+a.width/2)}px,${(b.top+b.height/2)-(a.top+a.height/2)}px) scale(${b.width/a.width})`;
+   L.classList.add('go');go();
+   T.push(setTimeout(finish,600))},900))}}
+/* cursor wave */
+{const cv=document.getElementById('wave'),x=cv.getContext('2d'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,D=window.devicePixelRatio||1,pts=[],mx=-999,my=-999,tx=-999,ty=-999,rip=[];
+ const G=28;function size(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0);pts=[];for(let yy=G/2;yy<H+G;yy+=G)for(let xx=G/2;xx<W+G;xx+=G)pts.push([xx,yy])}
+ size();addEventListener('resize',size);
+ addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});
+ addEventListener('pointerdown',e=>rip.push({x:e.clientX,y:e.clientY,t:performance.now()}),{passive:true});
+ addEventListener('pointerleave',()=>{tx=ty=-999});
+ let run=true;const fade=()=>{const hh=(document.querySelector('.hero')||{}).offsetHeight||H,o=Math.max(0,1-scrollY/(hh*.7));cv.style.opacity=o;if(o>0&&!run&&!RM){run=true;requestAnimationFrame(frame)}};addEventListener('scroll',fade,{passive:true});
+ function frame(t){if(cv.style.opacity==='0'){run=false;return}x.clearRect(0,0,W,H);mx+=(tx-mx)*.12;my+=(ty-my)*.12;const s=t*.0006;rip=rip.filter(r=>t-r.t<1600);
+  for(const [px,py] of pts){let ox=0,oy=Math.sin(px*.012+s*2)*3+Math.cos(py*.01+s*1.4)*3;const dx=px-mx,dy=py-my,d=Math.hypot(dx,dy);let a=.04,r=1;
+   if(d<160){const f=(1-d/160);ox+=dx/d*f*18||0;oy+=dy/d*f*18||0;a+=f*.35;r+=f*.9}
+   for(const R of rip){const age=(t-R.t)/1600,rad=age*520,dd=Math.hypot(px-R.x,py-R.y),band=Math.max(0,1-Math.abs(dd-rad)/40)*(1-age);if(band>0){ox+=(px-R.x)/dd*band*10||0;oy+=(py-R.y)/dd*band*10||0;a+=band*.6;r+=band}}
+   x.fillStyle=a>.2?`rgba(94,242,200,${Math.min(a,.9)})`:`rgba(255,255,255,${a})`;x.beginPath();x.arc(px+ox,py+oy,r,0,6.283);x.fill()}
+  if(!RM)requestAnimationFrame(frame)}
+ fade();requestAnimationFrame(frame);}
+
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const words=(el,txt,soft)=>{el.innerHTML=txt.split(' ').map((w,i)=>`<span style="--i:${i}"${soft&&i>=soft?' class="s"':''}>${w}</span>`).join(' ')};
+
+words(document.getElementById('eh'),'Ready to automate?');
+const hero=document.querySelector('.hero');
+const goHero=()=>{hero.classList.add('go');document.getElementById('h1').classList.add('in');hero.querySelectorAll('.rv').forEach(e=>e.classList.add('in'))};addEventListener('mogul:open',()=>setTimeout(goHero,120),{once:true});setTimeout(goHero,2000);
+
+/* phone */
+
+/* workflow phone */
+{const I=0,W=[{"n": "Email to quote", "d": "A client asks for pricing. Quote drafted, logged and sent.", "s": [["mail", "Gmail", "Northside Dental", "Quote for 40 chairs, delivered Friday?"], ["ai", "Mogul AI", "Request understood", "40 chairs · needed by Friday"], ["doc", "Quote", "Quote #1042 drafted", "$6,360 · ready to send"], ["crm", "CRM", "Deal updated", "Northside Dental · stage: Quote sent"], ["ai", "Mogul AI", "Reply sent", "2 minutes after the email arrived", 1]]}, {"n": "Leads", "d": "Every form scored. Good leads get a call booked.", "s": [["form", "Web form", "New submission", "Maya R. · Riverside Realty"], ["ai", "Mogul AI", "Lead scored 92", "High fit · wants a call this week"], ["crm", "CRM", "Assigned to Alex", "Riverside Realty added"], ["cal", "Calendar", "Call booked", "Thursday 2:00 PM · link sent", 1]]}, {"n": "Invoices", "d": "Numbers pulled into your sheet. Anything odd gets flagged.", "s": [["mail", "Gmail", "3 new invoices", "Supplier A, B and C"], ["ai", "Mogul AI", "Numbers extracted", "$5,200.50 total"], ["sheet", "Sheets", "Spreadsheet updated", "3 rows added"], ["bell", "Team alert", "Finance updated", "Summary posted · 1 invoice flagged", 1]]}, {"n": "Scheduling", "d": "A client wants to move. New time, every calendar updated.", "s": [["msg", "Messages", "Lakeview Clinic", "Can we move Thursday’s meeting?"], ["ai", "Mogul AI", "Checking calendars", "3 calendars · finding a time"], ["cal", "Calendar", "Moved to Fri 10:30", "All attendees updated"], ["vid", "Zoom", "New link sent", "Friday 10:30 AM", 1]]}];
+const M='<svg class="hem " width="13" height="15" viewBox="-6 -6 1008 1128" aria-hidden="true"><path d="M158.5 458.0 L158.5 468.0 L159.6 477.3 L161.9 485.7 L166.9 500.0 L173.0 512.0 L179.8 523.6 L184.3 528.4 L186.4 529.6 L188.6 530.0 L190.3 529.8 L192.1 528.8 L194.4 525.2 L195.1 521.3 L196.6 505.0 L198.0 499.3 L200.0 494.7 L202.9 490.5 L206.4 487.2 L210.7 484.4 L215.0 482.6 L219.7 481.6 L225.0 481.2 L244.3 482.4 L319.7 499.8 L338.0 502.6 L348.7 502.8 L355.7 501.6 L362.7 499.2 L368.0 496.2 L373.2 492.0 L378.5 486.3 L382.5 480.3 L385.1 474.0 L386.3 467.7 L386.0 463.7 L385.1 460.0 L383.4 456.3 L381.0 452.7 L377.8 449.3 L374.0 446.1 L370.0 443.6 L365.7 441.6 L259.0 410.9 L232.7 405.8 L222.3 404.5 L210.7 405.0 L200.7 407.3 L188.7 411.8 L184.3 414.3 L180.4 417.2 L172.1 425.7 L165.5 435.7 L161.0 446.3 L159.4 452.3Z M184.5 350.3 L183.1 362.7 L183.1 370.3 L183.6 375.3 L184.8 378.9 L186.4 381.7 L188.7 383.9 L191.4 385.4 L194.3 386.1 L198.0 386.2 L213.7 383.9 L220.0 383.5 L232.7 384.4 L241.0 385.6 L333.7 413.8 L392.3 429.7 L399.7 430.4 L407.0 429.4 L415.7 426.5 L423.0 422.6 L428.4 417.9 L433.3 411.7 L436.9 404.7 L439.3 397.0 L439.6 392.7 L439.1 388.3 L437.7 383.7 L435.2 378.7 L432.5 374.8 L429.1 371.3 L425.3 368.4 L421.0 366.0 L393.7 354.8 L285.7 315.8 L274.3 312.1 L259.0 308.4 L248.0 307.5 L234.3 309.0 L221.0 312.5 L209.3 317.5 L201.1 323.5 L194.1 331.0 L187.9 341.0Z M226.9 262.0 L225.3 270.7 L225.6 278.0 L226.4 280.6 L227.8 282.9 L229.5 284.6 L231.8 286.0 L237.3 287.4 L261.7 289.5 L284.0 295.2 L416.7 345.4 L426.3 348.6 L436.0 350.1 L443.0 350.2 L450.0 348.8 L458.0 345.8 L465.0 341.4 L471.1 335.8 L475.0 330.0 L477.5 323.3 L478.4 317.7 L478.5 311.0 L477.9 305.7 L476.6 300.7 L474.4 296.0 L471.6 291.8 L467.9 288.0 L463.7 284.9 L455.0 280.4 L398.3 254.6 L337.0 228.9 L320.0 222.8 L311.0 220.0 L295.0 217.3 L279.7 217.3 L274.0 218.1 L269.0 219.3 L254.7 225.0 L249.7 227.9 L245.4 231.1 L240.9 235.4 L236.8 240.3 L231.4 249.3Z M317.5 184.3 L315.9 191.0 L316.3 196.6 L318.8 201.2 L323.1 204.6 L352.3 215.6 L445.7 258.9 L464.0 266.0 L471.3 267.4 L478.3 267.2 L485.3 265.6 L493.0 262.3 L499.0 258.1 L504.4 252.6 L507.9 247.0 L510.7 240.0 L511.6 235.7 L511.7 231.0 L511.1 226.3 L509.6 221.7 L507.5 217.7 L504.7 213.8 L501.2 210.2 L496.7 206.5 L487.3 200.7 L442.0 175.1 L406.0 158.0 L388.3 151.4 L378.0 149.4 L367.0 149.2 L355.7 151.4 L345.0 155.1 L336.0 160.6 L327.6 168.1 L321.7 175.7Z M430.7 134.7 L430.8 137.2 L432.1 140.0 L434.3 142.2 L437.1 143.9 L441.3 145.6 L461.3 151.3 L477.3 157.5 L483.3 160.4 L489.0 164.9 L499.8 176.8 L503.7 179.8 L507.7 182.2 L515.3 185.4 L528.3 189.8 L540.0 192.6 L548.3 193.9 L571.7 194.7 L588.0 193.3 L597.0 191.6 L677.7 169.9 L682.6 167.8 L685.9 165.7 L688.1 163.0 L689.0 159.9 L688.7 156.7 L686.9 153.0 L683.7 149.1 L679.3 144.9 L674.7 141.3 L670.0 138.5 L658.3 133.8 L642.3 130.5 L630.7 129.2 L611.3 130.1 L589.3 133.4 L584.7 133.4 L579.7 132.8 L572.0 130.8 L564.0 127.9 L525.3 109.5 L513.0 105.9 L504.3 104.3 L490.7 104.0 L482.3 104.4 L470.0 106.8 L462.0 109.3 L448.7 115.9 L440.4 121.4 L436.5 124.8 L433.4 128.4 L431.5 131.7Z M30.3 26.0 L19.3 37.0 L15.0 42.7 L11.0 49.0 L5.3 61.0 L2.7 69.3 L1.0 77.0 L0.7 81.0 L0.0 81.7 L0.0 1040.0 L0.7 1040.7 L1.0 1044.7 L2.7 1052.3 L7.0 1064.7 L12.0 1074.3 L19.3 1084.7 L30.3 1095.7 L36.0 1100.0 L42.3 1104.0 L50.3 1108.0 L60.3 1111.7 L70.3 1114.0 L79.0 1115.0 L916.0 1115.0 L928.0 1113.3 L940.7 1109.7 L952.7 1104.0 L959.0 1100.0 L964.7 1095.7 L975.7 1084.7 L980.0 1079.0 L984.0 1072.7 L988.0 1064.7 L991.7 1054.7 L994.0 1044.7 L995.0 1036.0 L995.0 85.7 L993.3 73.7 L989.7 61.0 L984.0 49.0 L980.0 42.7 L975.7 37.0 L964.7 26.0 L959.0 21.7 L952.7 17.7 L944.7 13.7 L934.7 10.0 L924.7 7.7 L916.0 6.7 L79.0 6.7 L67.0 8.3 L54.3 12.0 L42.3 17.7 L36.0 21.7Z M58.7 1053.3 L52.7 1046.0 L47.7 1037.3 L44.0 1027.3 L42.3 1018.7 L42.0 1007.7 L42.3 1007.3 L42.3 905.7 L42.7 893.4 L54.9 883.9 L59.1 879.5 L63.2 873.0 L74.4 852.0 L82.8 839.7 L98.1 819.0 L116.8 799.1 L138.7 779.6 L175.7 752.1 L210.3 731.2 L241.0 715.3 L253.3 709.5 L302.7 688.5 L415.3 646.0 L461.0 625.5 L509.3 598.9 L515.2 597.1 L517.5 597.4 L519.1 598.3 L519.9 599.6 L520.0 601.2 L518.3 605.3 L514.2 610.3 L504.5 620.6 L495.3 628.7 L467.0 650.4 L424.3 676.0 L356.3 711.7 L325.0 729.9 L275.3 764.3 L249.7 784.8 L240.8 792.8 L210.1 824.7 L191.1 848.7 L184.0 858.3 L172.1 877.0 L166.8 886.3 L150.3 920.0 L140.1 942.0 L135.5 954.3 L129.8 974.0 L127.8 982.7 L119.8 1033.3 L116.0 1072.4 L100.0 1073.0 L94.0 1072.3 L87.7 1071.0 L77.7 1067.3 L72.7 1064.7 L64.7 1059.0Z M930.3 1059.0 L926.0 1062.3 L917.3 1067.3 L906.0 1071.3 L895.0 1073.0 L873.0 1072.3 L864.3 1059.0 L857.8 1051.3 L742.4 935.7 L709.1 898.7 L703.4 891.3 L693.7 876.7 L681.3 856.0 L673.2 839.7 L666.7 821.7 L660.3 795.0 L658.8 784.7 L659.0 766.3 L662.4 745.7 L662.6 741.1 L662.1 739.1 L661.1 737.6 L659.5 736.6 L657.5 736.4 L652.7 737.6 L645.0 741.3 L631.7 749.5 L623.0 755.4 L600.4 774.3 L582.3 793.3 L576.4 801.0 L567.8 813.7 L554.1 838.0 L547.0 854.3 L540.2 876.3 L536.2 897.7 L535.4 908.0 L535.5 938.3 L538.8 968.3 L544.2 990.3 L551.4 1012.7 L570.8 1058.0 L577.9 1072.3 L565.7 1072.7 L393.7 1072.7 L381.5 1072.3 L378.9 1057.3 L373.2 1016.7 L372.8 1010.0 L373.6 975.3 L374.5 965.0 L379.6 932.3 L384.7 910.0 L387.9 899.7 L397.8 871.3 L414.9 836.0 L420.5 826.7 L434.9 805.0 L450.9 784.3 L457.6 776.4 L477.7 757.1 L495.0 741.9 L504.7 735.1 L532.7 717.6 L571.3 698.7 L643.0 672.5 L689.3 652.6 L700.3 647.4 L723.7 634.9 L781.7 597.4 L790.7 592.0 L810.7 582.1 L846.7 567.6 L853.7 564.2 L858.6 560.7 L862.8 556.8 L866.2 552.3 L868.7 547.7 L871.0 540.3 L872.1 532.7 L871.6 523.7 L870.1 515.7 L867.4 509.0 L863.9 503.5 L859.2 499.2 L854.0 496.4 L849.0 495.2 L842.7 494.8 L836.3 495.3 L825.7 496.9 L817.0 498.7 L768.4 511.4 L765.5 511.4 L763.3 510.8 L761.8 509.7 L761.2 508.0 L761.3 506.3 L762.3 504.2 L765.8 500.5 L772.3 496.3 L785.7 489.0 L803.0 481.3 L842.0 469.5 L849.3 465.6 L855.0 460.5 L859.2 454.3 L862.8 446.7 L864.5 439.7 L865.0 432.3 L863.7 424.0 L861.1 415.3 L857.4 408.4 L852.9 402.8 L847.3 398.4 L840.3 394.7 L832.7 392.6 L826.0 392.1 L819.3 393.0 L796.0 397.6 L736.3 412.1 L733.1 412.5 L730.4 412.2 L728.5 411.1 L727.7 409.5 L727.8 407.6 L728.9 405.6 L733.4 401.5 L740.3 397.4 L757.7 388.6 L790.3 376.4 L822.0 367.9 L827.9 365.1 L832.4 361.5 L836.4 356.3 L839.3 350.0 L841.4 341.7 L842.0 334.3 L841.0 327.0 L838.4 318.0 L835.0 310.7 L830.6 304.1 L826.9 300.0 L822.7 296.4 L818.0 293.3 L813.0 290.9 L809.0 289.5 L804.7 288.7 L792.3 288.4 L781.7 289.4 L753.0 293.8 L686.0 311.1 L682.8 311.5 L680.4 311.2 L678.8 310.4 L677.9 309.0 L677.9 307.2 L678.8 305.3 L683.1 301.3 L701.3 291.0 L711.7 285.7 L740.0 275.6 L786.3 264.5 L793.2 261.1 L796.0 258.9 L798.6 255.9 L800.6 252.7 L802.1 249.0 L803.3 241.0 L802.4 227.0 L801.2 221.7 L799.6 217.3 L793.7 207.7 L785.9 199.0 L777.3 192.6 L768.0 188.2 L759.0 185.9 L749.0 184.8 L741.3 184.8 L730.3 185.9 L719.7 187.9 L663.0 201.9 L625.7 213.3 L589.3 226.8 L556.7 241.4 L548.4 246.2 L544.3 250.1 L541.1 254.7 L533.4 271.0 L530.4 276.0 L517.0 291.7 L512.9 298.3 L511.4 302.7 L510.7 307.3 L510.8 330.0 L509.6 335.7 L507.6 342.3 L504.1 350.3 L497.0 364.0 L480.5 389.0 L477.2 394.7 L474.8 400.7 L468.5 422.0 L464.6 431.0 L459.3 439.0 L452.3 447.6 L431.0 467.8 L425.5 473.7 L409.8 496.3 L402.4 505.1 L396.0 510.8 L386.7 517.5 L379.0 521.9 L371.3 525.1 L356.7 529.0 L346.7 531.0 L313.0 531.5 L306.0 532.1 L300.7 533.1 L289.7 536.9 L281.0 540.6 L263.0 550.6 L254.0 556.3 L203.3 593.9 L170.0 622.4 L141.0 648.5 L114.4 675.0 L88.6 702.7 L62.4 735.0 L54.4 746.0 L42.7 758.7 L42.3 746.7 L42.3 114.3 L42.0 114.0 L42.0 106.7 L42.7 100.7 L44.0 94.3 L47.7 84.3 L50.3 79.3 L54.7 73.0 L58.7 68.3 L64.7 62.7 L72.7 57.0 L81.7 52.7 L92.0 49.7 L100.0 48.7 L107.3 48.7 L107.7 49.0 L887.3 49.0 L887.7 48.7 L895.0 48.7 L901.0 49.3 L907.3 50.7 L917.3 54.3 L922.3 57.0 L928.7 61.3 L933.3 65.3 L939.0 71.3 L944.7 79.3 L949.0 88.3 L952.0 98.7 L953.0 106.7 L953.0 114.0 L952.7 114.3 L952.7 697.7 L952.2 709.9 L936.3 705.4 L927.0 701.8 L896.3 684.5 L887.3 678.7 L868.0 662.9 L860.5 656.2 L852.1 645.7 L838.4 624.2 L833.9 620.5 L829.0 619.2 L824.3 619.9 L819.3 621.8 L812.3 625.8 L804.3 631.1 L793.6 640.2 L781.9 653.3 L774.6 664.3 L769.9 673.3 L766.9 680.3 L763.4 692.0 L762.4 704.7 L762.4 715.3 L762.9 721.3 L764.6 729.7 L767.0 737.7 L769.4 743.3 L781.5 764.0 L786.2 770.7 L798.2 784.3 L806.4 792.5 L879.7 856.3 L889.0 865.1 L912.2 891.0 L918.5 898.7 L922.6 905.0 L934.8 927.0 L937.6 931.1 L940.6 934.2 L952.2 943.8 L952.7 956.0 L953.0 1015.0 L952.0 1023.0 L949.0 1033.3 L944.7 1042.3 L939.0 1050.3Z" fill="#06120f" fill-rule="evenodd"/></svg>';
+const BR={mail:['gmail','#EA4335','mail'],cal:['googlecalendar','#4285F4','calendar'],sheet:['googlesheets','#34A853','sheet'],vid:['zoom','#0B5CFF','video']},LU={doc:'file-text',crm:'contact',form:'clipboard-list',msg:'message-circle',bell:'bell-ring'};
+const ic=(k,sz)=>k==='ai'?M:BR[k]?`<span class="bi" data-brand="${BR[k][0]}" data-c="${BR[k][1]}" data-fb="${BR[k][2]}" style="width:${sz}px;height:${sz}px"></span>`:`<i data-lucide="${LU[k]||'circle'}" style="width:${sz}px;height:${sz}px;color:#e9eeec"></i>`;
+const sec=document.querySelector('.wfx'),wl=document.getElementById('wl'),feed=document.getElementById('feed'),isl=document.getElementById('isl');
+const STEP=1400,HOLD=2600,RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const d=new Date(),tm=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}).replace(/\s?[AP]M/i,'');
+document.getElementById('clk').textContent=tm;document.getElementById('sbt').textContent=tm;document.getElementById('dt').textContent=d.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'});
+wl.innerHTML=W.map((w,i)=>{const apps=[...new Set(w.s.map(s=>s[0]))];return `<li role="presentation"><button type="button" role="tab" aria-selected="false" data-i="${i}" style="--dur:${w.s.length*STEP+HOLD}ms"><h3>${w.n}</h3><span class="ic" aria-hidden="true">${apps.map(k=>`<i class="${k==='ai'?'ai':BR[k]?'br':''}">${ic(k,14)}</i>`).join('')}</span><span class="bar"><b></b></span></button></li>`}).join('');
+window.paintIcons&&paintIcons(wl);const bs=[...wl.querySelectorAll('button')];let wi=0,tms=[],on=false;
+function play(i){tms.forEach(clearTimeout);tms=[];wi=i;feed.innerHTML='';
+ bs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);if(j===i&&innerWidth<=820){const l=b.parentElement;wl.scrollTo({left:l.offsetLeft-20,behavior:'smooth'})}const bb=b.querySelector('.bar b');bb.style.animation='none';void bb.offsetWidth;bb.style.animation=''});
+ const w=W[i];
+ w.s.forEach((s,k)=>tms.push(setTimeout(()=>{const [a,app,t,bd,done]=s;
+  feed.querySelectorAll('.fn').forEach(n=>n.classList.add('old'));
+  const n=document.createElement('div');n.className='fn'+(done?' done':'');
+  n.innerHTML=`<span class="a${a==='ai'?' ai':BR[a]?' br':''}">${ic(a,15)}</span><div class="t">${t}<s>· ${app}</s><em>now</em></div><div class="bd">${bd}</div>`;
+  feed.prepend(n);window.paintIcons&&paintIcons(n);{const max=innerWidth<=420?3:5;[...feed.children].slice(max).forEach(c=>c.remove())}isl.classList.add('wide');setTimeout(()=>isl.classList.remove('wide'),600)},RM?0:300+k*STEP)));
+ if(!RM)tms.push(setTimeout(()=>{if(on)play((wi+1)%W.length)},w.s.length*STEP+HOLD))}
+bs.forEach(b=>b.addEventListener('click',()=>play(+b.dataset.i)));
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!on){on=true;play(wi)}else if(!e.isIntersecting&&on){on=false;tms.forEach(clearTimeout)}}),{threshold:.3}).observe(sec);
+}
+/* availio heartbeat */
+{const sec=document.getElementById('group'),cv=document.getElementById('ecg'),x=cv.getContext('2d'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let W=0,H=0,dpr=1,beats=[],vis=false,raf=0;
+ const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=sec.clientWidth;H=sec.clientHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};
+ const P=240;
+ const ecg=u=>{const f=((u%P)+P)%P/P;
+  if(f<.10)return -5*Math.sin(f/.10*Math.PI);
+  if(f<.16)return 0;
+  if(f<.18)return 9*(f-.16)/.02;
+  if(f<.21)return 9-58*(f-.18)/.03;
+  if(f<.24)return -49+67*(f-.21)/.03;
+  if(f<.26)return 18-18*(f-.24)/.02;
+  if(f<.36)return 0;
+  if(f<.50)return -11*Math.sin((f-.36)/.14*Math.PI);
+  return 0};
+ const heart=(cx,cy,s,col,rot)=>{x.save();x.translate(cx,cy);x.rotate(rot||0);x.scale(s/16,s/16);x.beginPath();x.moveTo(0,5);x.bezierCurveTo(-1,4,-8,0,-8,-4.5);x.bezierCurveTo(-8,-8,-5,-9.5,-3,-9.5);x.bezierCurveTo(-1.4,-9.5,-.4,-8.5,0,-7.4);x.bezierCurveTo(.4,-8.5,1.4,-9.5,3,-9.5);x.bezierCurveTo(5,-9.5,8,-8,8,-4.5);x.bezierCurveTo(8,0,1,4,0,5);x.closePath();x.fillStyle=col;x.fill();x.restore()};
+ const CL=['94,242,200','45,212,191','198,246,110','255,143,163'];
+ const edgeX=()=>{const m=Math.max(40,(W-1100)/2+20);return Math.random()<.5?Math.random()*m*1.6:W-Math.random()*m*1.6};
+ let amb=[];const seed=()=>{amb=Array.from({length:W<700?10:22},(_,i)=>({x:i%3?edgeX():Math.random()*W,y:Math.random()*H,s:8+Math.random()*14,v:.15+Math.random()*.35,p:Math.random()*6,a:.18+Math.random()*.3,r:(Math.random()-.5)*.5,c:CL[i%4]}))};
+ function frame(t){if(!vis){raf=0;return}x.clearRect(0,0,W,H);
+  const y0=Math.max(64,(parseFloat(getComputedStyle(sec).paddingTop)||110)*.46),head=(t*.32)%(W+300);
+  x.lineWidth=1.5;x.lineJoin='round';
+  x.beginPath();for(let i=0;i<=W;i+=2){const yy=y0+ecg(i);i?x.lineTo(i,yy):x.moveTo(i,yy)}x.strokeStyle='rgba(45,212,191,.10)';x.stroke();
+  const g=x.createLinearGradient(head-260,0,head,0);g.addColorStop(0,'rgba(45,212,191,0)');g.addColorStop(1,'rgba(94,242,200,.9)');
+  x.beginPath();for(let i=Math.max(0,head-260);i<=Math.min(W,head);i+=2){const yy=y0+ecg(i);i===Math.max(0,head-260)?x.moveTo(i,yy):x.lineTo(i,yy)}x.strokeStyle=g;x.lineWidth=2;x.shadowColor='#5ef2c8';x.shadowBlur=10;x.stroke();x.shadowBlur=0;
+  if(head<W){x.beginPath();x.arc(head,y0+ecg(head),3,0,7);x.fillStyle='#d5fff6';x.fill()}
+  /* ambient hearts */
+  amb.forEach(o=>{o.y-=o.v;o.x+=Math.sin(t/1400+o.p)*.25;if(o.y<-20){o.y=H+20;o.x=edgeX()}
+   const tw=.55+.45*Math.sin(t/900+o.p);heart(o.x,o.y,o.s,`rgba(${o.c},${o.a*tw})`,o.r+Math.sin(t/1600+o.p)*.15)});
+  /* tap bursts */
+  beats=beats.filter(b=>t-b.t<1600);
+  beats.forEach(b=>{const a=(t-b.t)/1600,e=1-Math.pow(1-Math.min(1,a*1.4),3);
+   b.h.forEach(q=>{const d=q.d*e,px=b.x+Math.cos(q.ang)*d,py=b.y+Math.sin(q.ang)*d-a*40;
+    heart(px,py,q.s*(a<.15?a/.15:1),`rgba(${q.c},${(1-a)*.95})`,q.r)})});
+  raf=requestAnimationFrame(frame)}
+ size();seed();addEventListener('resize',()=>{size();seed()});new ResizeObserver(size).observe(sec);
+ if(!RM){new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(frame)}).observe(sec);
+}}
+/* availio app */
+{const st=document.getElementById('stagea'),sc=document.getElementById('scan'),cc=document.getElementById('ccount'),cb=document.getElementById('cbadge'),bad=document.getElementById('badcell'),warn=st.querySelector('.c.warn'),i1=document.getElementById('ci1'),i2=document.getElementById('ci2'),ag=document.getElementById('allg'),pn=document.getElementById('pn');let ran=false;
+ const ob=bad.innerHTML,ow=warn.innerHTML;
+ const reset=()=>{[[bad,ob],[warn,ow]].forEach(([c,html])=>{c.classList.remove('fixed','flag');c.innerHTML=html});[i1,i2].forEach(ci=>{ci.classList.remove('done');ci.querySelector('small').textContent=ci===i1?'Conflict':'Booked elsewhere';ci.querySelector('button').textContent='Resolve'});cb.classList.remove('ok');cb.textContent='2';ag.textContent='Click a flagged shift to fix it';pn.classList.remove('show')};
+ const check=()=>{if(i1.classList.contains('done')&&i2.classList.contains('done'))reset();sc.classList.remove('go');void sc.offsetWidth;sc.classList.add('go');cc.textContent='Checking…';
+  setTimeout(()=>{[[bad,i1],[warn,i2]].forEach(([c,ci],k)=>{if(!ci.classList.contains('done'))c.classList.add('flag');setTimeout(()=>ci.classList.add('show'),k*180)});
+   const left=[i1,i2].filter(ci=>!ci.classList.contains('done')).length;cc.textContent=left?left+' found':'All clear';cb.textContent=left;cb.classList.toggle('ok',!left);if(!left){cb.textContent='0';ag.textContent='Schedule ready to publish'}},1200)};
+ const fix=(ci,cell,lbl)=>{if(ci.classList.contains('done'))return;ci.classList.add('done');ci.querySelector('small').textContent='Resolved';ci.querySelector('button').textContent='Fixed';cell.classList.remove('flag');cell.classList.add('fixed');
+  if(lbl)cell.innerHTML=lbl;const left=st.querySelectorAll('.ci.show:not(.done)').length;cc.textContent=left?left+' left':'All clear';cb.textContent=left;if(!left){cb.classList.add('ok');cb.textContent='0';ag.textContent='Schedule ready to publish'}
+  if(cell===bad)pn.classList.add('show')};
+ document.getElementById('runck').addEventListener('click',check);
+ document.getElementById('fix1').addEventListener('click',()=>fix(i1,bad,'<b>8:00–16:00</b>Emergency'));
+ document.getElementById('fix2').addEventListener('click',()=>fix(i2,warn,'<b>8:00–16:00</b>Cardiology'));
+ bad.addEventListener('click',()=>{if(bad.classList.contains('flag'))fix(i1,bad,'<b>8:00–16:00</b>Emergency')});
+ warn.addEventListener('click',()=>{if(warn.classList.contains('flag'))fix(i2,warn,'<b>8:00–16:00</b>Cardiology')});
+ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();st.classList.add('in');if(!ran){ran=true;setTimeout(check,1800);setTimeout(()=>fix(i1,bad,'<b>8:00–16:00</b>Emergency'),5200)}}},{threshold:.25}).observe(st);}
+
+
+/* reveals */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('section:not(.hero) .rv,section:not(.hero) .bw').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+}</script>
+</body>
+</html>
