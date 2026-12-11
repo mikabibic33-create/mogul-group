@@ -15,7 +15,7 @@
 <meta name="twitter:image" content="https://mikabibic33-create.github.io/mogul-group/og.png">
 <meta name="theme-color" content="#0a0b0c">
 <link rel="preconnect" href="https://calendly.com"><link rel="preconnect" href="https://assets.calendly.com"><link rel="dns-prefetch" href="https://calendly.com">
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="icon" type="image/webp" sizes="64x64" href="favicon.webp"><link rel="alternate icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <meta name="claude:search" content="Compact, sleek website for Mogul Group, a Montreal studio building personalized AI software. Dark page with soft drifting blurred light, words that blur in, a phone that rises with an AI notification typing itself, service chips that pop in, a live strip of tasks completing, the group's products and a three-step process, ending on a calm logo card. Like a cinematic product launch video.">
@@ -360,7 +360,7 @@ background:radial-gradient(120% 70% at 20% 95%,#58f0c4 0,transparent 55%),radial
 <div class="wrap">
 <h2 class="h2 rv">Whole workflows. <i>On autopilot.</i></h2>
 <div class="grid">
-<div class="wlw"><ul class="wl rv" id="wl" role="tablist" aria-label="Workflows"></ul><button type="button" class="wv rv" id="wv" aria-haspopup="dialog"><span class="po"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span><b id="wvt">Watch the Email to quote video</b><small>30 seconds · with sound</small></span></button></div>
+<div class="wlw"><ul class="wl rv" id="wl" role="tablist" aria-label="Workflows"></ul><button type="button" class="wv rv" id="wv" aria-haspopup="dialog"><span class="po"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span><b id="wvt">Watch: Email to quote</b><small>30 seconds · with sound</small></span></button></div>
 <div class="ph rv" role="img" aria-label="Phone showing each step of the selected workflow as it happens">
 <span class="btn ac"></span><span class="btn v1"></span><span class="btn v2"></span><span class="btn pw"></span>
 <div class="bz"><div class="scr">
@@ -774,7 +774,7 @@ const tick=()=>{if(v.duration)bars[cur].firstChild.style.width=(v.currentTime/v.
 const load=i=>{cur=(i+V.length)%V.length;const [f,n,d,g]=V[cur];
  bars.forEach((b,k)=>{b.className=k<cur?'done':'';b.firstChild.style.width=k<cur?'100%':'0'});
  T.textContent=n;N.textContent=`Workflow ${cur+1} of ${V.length} · Mogul Group`;Dd.textContent=d;sv.style.setProperty('--sg',g);
- v.src='videos/'+f+'.mp4';v.poster='videos/'+f+'.jpg';v.currentTime=0;sv.classList.remove('paused');const p=v.play();p&&p.catch(()=>{muted=true;setS();v.play().catch(()=>sv.classList.add('paused'))})};
+ v.src='videos/'+f+'.mp4';v.poster='videos/'+f+'.webp';v.currentTime=0;sv.classList.remove('paused');const p=v.play();p&&p.catch(()=>{muted=true;setS();v.play().catch(()=>sv.classList.add('paused'))})};
 const open=i=>{last=document.activeElement;sv.classList.add('on');document.documentElement.style.overflow='hidden';setS();load(i);cancelAnimationFrame(raf);tick();document.getElementById('svx').focus();document.getElementById('demo').classList.add('paused')};
 const close=()=>{sv.classList.remove('on');v.pause();cancelAnimationFrame(raf);document.documentElement.style.overflow='';last&&last.focus&&last.focus()};
 const pp=()=>{if(v.paused){v.play();sv.classList.remove('paused')}else{v.pause();sv.classList.add('paused')}};
@@ -788,9 +788,32 @@ const sel=()=>{const b=document.querySelector('#wl button[aria-selected=true]');
 const wv=document.getElementById('wv'),wvt=document.getElementById('wvt');
 wv.addEventListener('click',()=>open(sel()));
 document.querySelector('.wfx .ph').addEventListener('click',()=>open(sel()));
-new MutationObserver(()=>{wvt.textContent=`Watch the ${V[sel()][1]} video`}).observe(document.getElementById('wl'),{subtree:true,attributes:true,attributeFilter:['aria-selected']});
+new MutationObserver(()=>{wvt.textContent=`Watch: ${V[sel()][1]}`}).observe(document.getElementById('wl'),{subtree:true,attributes:true,attributeFilter:['aria-selected']});
 }</script>
 
+
+<style>
+/* phone layout fixes */
+@media (max-width:820px){
+ .wfx .grid{grid-template-columns:minmax(0,1fr) auto!important;gap:14px!important;align-items:center!important;margin-top:20px!important}
+ .wfx .wl{display:flex!important;flex-direction:column;gap:8px;overflow:visible!important;margin:0!important;padding:0!important;scroll-snap-type:none!important}
+ .wfx .wl li{flex:none}
+ .wfx .wl button{display:flex!important;width:100%!important;padding:13px 14px!important;border-radius:16px!important;min-height:48px}
+ .wfx .wl h3{font-size:15px!important;white-space:normal!important;line-height:1.15}
+ .wfx .wl .bar{left:14px!important;right:14px!important;bottom:5px!important}
+ .wfx .ph{width:232px!important;zoom:.78}
+ .wv{margin-top:12px;padding:7px 14px 7px 7px;gap:10px;width:100%;box-sizing:border-box}
+ .wv .po{width:34px;height:34px}.wv .po svg{width:13px;height:13px}
+ .wv b{font-size:13px}.wv small{display:none}
+ .ph .tap{bottom:16px;font-size:10.5px;padding:6px 10px 6px 7px}.ph .tap i{width:16px;height:16px}
+ .avs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin-top:28px!important}
+ .avs>*{padding:12px 10px!important;border-radius:14px!important;gap:2px!important;min-height:0!important}
+ .avs .s{font-size:10px!important;margin-bottom:2px!important;gap:4px!important}
+ .avs h4{font-size:13.5px!important;line-height:1.2}
+ .avt2{font-size:22px!important;gap:4px!important}.avt2 svg{width:16px!important;height:16px!important}
+ .av{padding-bottom:30px!important}
+}
+</style>
 <style>
 .bkm{position:fixed;inset:0;z-index:320;display:flex;align-items:center;justify-content:center;padding:16px;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
 .bkm.on{visibility:visible;opacity:1}
