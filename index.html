@@ -542,6 +542,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .bcal{position:relative;border-radius:24px;overflow:hidden;background:#f7f9f8;min-height:700px;box-shadow:0 0 0 1px rgba(94,242,200,.35),0 30px 90px rgba(0,0,0,.45),0 0 60px rgba(94,242,200,.12)}
 .bcal iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .5s}
 .bcal.bkok iframe{opacity:1}
+.bcal .bfb{position:absolute;inset:0;z-index:3;display:none;place-content:center;justify-items:center;text-align:center;gap:10px;padding:30px;background:radial-gradient(80% 60% at 50% 0%,rgba(94,242,200,.18),transparent 70%),#0d1613}
+.bcal.bkfb{min-height:440px}.bcal.bkfb .bfb{display:grid}.bcal.bkfb iframe,.bcal.bkfb .bld{display:none}
+.bcal .bfb .bic{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--mint),var(--lime));color:#06120f;margin-bottom:8px}.bcal .bfb .bic svg{width:30px;height:30px}
+.bcal .bfb b{font-size:24px;font-weight:600;color:var(--fg);letter-spacing:-.02em}.bcal .bfb small{color:var(--soft);font-size:15px;margin-bottom:12px}.bcal .bfb .pill{height:50px;padding:0 28px;font-size:16px}.bcal .bfb em{font-style:normal;font-size:12.5px;color:var(--mute);margin-top:4px}
 .bcal .bld{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;color:#4b5563;font-size:14px}
 .bcal .bld i{width:34px;height:34px;border-radius:50%;border:3px solid #d1d5db;border-top-color:#14b8a6;animation:spin .9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -559,7 +563,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span><b>Live AI demo</b><small>See Mogul AI run workflows like yours, with real scenarios.</small></span></li>
 <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span><b>Your custom plan</b><small>Leave with a clear roadmap of what we'd automate first.</small></span></li>
 </ul><div class="meta"><a href="mailto:team@mogulai.ca">team@mogulai.ca</a><a href="tel:+14389283560">438-928-3560</a><span>Montreal, QC</span></div></div>
-<div class="rv"><div class="bcal" id="bkcal" data-src="https://calendly.com/team-mogulai/30min"><div class="bld"><i></i>Loading available times…</div></div>
+<div class="rv"><div class="bcal" id="bkcal" data-src="https://calendly.com/team-mogulai/30min"><div class="bld"><i></i>Loading available times…</div><div class="bfb"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg></span><b>Pick a time for your demo</b><small>Free · 30 minutes · pick any open slot</small><a class="pill p-w" href="https://calendly.com/team-mogulai/30min" target="_blank" rel="noopener">Choose a time</a><em>Opens our booking calendar</em></div></div>
 <span class="alt">Calendar not loading? <a href="https://calendly.com/team-mogulai/30min" target="_blank" rel="noopener">Open it in a new tab</a></span></div>
 </div>
 </div>
@@ -568,9 +572,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 const c=document.getElementById('bkcal');let done=false;
 const go=()=>{if(done)return;done=true;const f=document.createElement('iframe');
  f.src=c.dataset.src+'?embed_type=Inline&embed_domain='+encodeURIComponent(location.hostname||'mogul-group')+'&hide_gdpr_banner=1&hide_landing_page_details=1&primary_color=14b8a6';
- f.title='Book your free AI demo with Mogul AI';f.loading='lazy';f.addEventListener('load',()=>c.classList.add('bkok'));c.append(f)};
+ f.title='Book your free AI demo with Mogul AI';f.loading='lazy';f.addEventListener('load',()=>setTimeout(()=>{if(!alive)c.classList.add('bkok')},400));c.append(f)};
 'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect()}},{rootMargin:'900px'}).observe(c):go();
-document.addEventListener('click',e=>{const a=e.target.closest('a[href="#book"]');if(!a)return;go();const sv=document.getElementById('sv');if(sv&&sv.classList.contains('on'))document.getElementById('svx').click()});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=id?document.getElementById(id):document.body;if(!t)return;e.preventDefault();
+ if(id==='book')go();const sv=document.getElementById('sv');if(sv&&sv.classList.contains('on'))document.getElementById('svx').click();
+ const y=t.getBoundingClientRect().top+scrollY-(id==='book'?20:0);scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},true);
+/* fallback when the calendar can't be shown inside this page */
+let alive=false;addEventListener('message',e=>{if(/calendly\.com$/.test(new URL(e.origin||'http://x').hostname)){alive=true;c.classList.add('bkok');c.classList.remove('bkfb')}});
+const fb=()=>{if(alive)return;c.classList.add('bkfb')};
+new MutationObserver(()=>{if(c.querySelector('iframe')&&!c.dataset.t){c.dataset.t=1;setTimeout(fb,7000)}}).observe(c,{childList:true});
 }</script>
 <footer><div class="wrap"><span>© 2025 Mogul Group</span><span><a href="mailto:team@mogulai.ca">team@mogulai.ca</a> · <a href="tel:+14389283560">438-928-3560</a></span></div></footer>
 
