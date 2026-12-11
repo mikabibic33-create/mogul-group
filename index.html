@@ -481,29 +481,39 @@ background:radial-gradient(120% 70% at 20% 95%,#58f0c4 0,transparent 55%),radial
 <h2 class="h2 rv">Our first venture: <span class="avx">Availio<svg class="avh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.6 6.7 4.6c2.2 0 3.7 1.2 5.3 3.2 1.6-2 3.1-3.2 5.3-3.2 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></span></h2>
 <p class="lead rv">AI scheduling for clinical staff.</p>
 <div class="cta2 rv"><a class="tl2" href="https://availio.ca">Visit availio.ca <i data-lucide="arrow-right" class="lic" style="width:16px;height:16px"></i></a></div>
-<div class="stagea" id="stagea">
-<div class="win" role="img" aria-label="The Availio app: a weekly Emergency department schedule, a conflict check that flags an overlapping shift, and a staff phone app">
-<div class="wbar"><b></b><b></b><b></b><span class="url">availio.ca</span></div>
-<div class="app">
-<aside class="side"><div class="brand"><span class="ita">Availio</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><span class="ni on"><i data-lucide="calendar-days" class="lic" style="width:16px;height:16px"></i>Schedule</span><span class="ni"><i data-lucide="users" class="lic" style="width:16px;height:16px"></i>Staff</span><span class="ni"><i data-lucide="triangle-alert" class="lic" style="width:16px;height:16px"></i>Conflicts<em id=cbadge>2</em></span><span class="ni"><i data-lucide="list-checks" class="lic" style="width:16px;height:16px"></i>Tasks</span><span class="ni"><i data-lucide="clock" class="lic" style="width:16px;height:16px"></i>Time off</span><div class="org"><b>Downtown Clinic</b>4 departments · 86 staff</div></aside>
-<div class="main">
-<div class="mh"><h4>Emergency</h4><small>Week of June 1</small><span class="aib">AI built</span><div class="seg"><span>Day</span><span class="on">Week</span><span>Month</span></div><button class="run" type="button" id="runck">Run conflict check</button></div>
-<div class="gridw"><div class="gh"><span>Staff</span><span>Mon<em>1</em></span><span>Tue<em>2</em></span><span>Wed<em>3</em></span><span>Thu<em>4</em></span><span>Fri<em>5</em></span></div><div class="gr"><span class="who"><i>SM</i><span>S. Martin<small>RN</small></span></span><span class="c " style="--i:0"><b>8:00–16:00</b>Emergency</span><span class="c bad" style="--i:1" id=badcell><b>10:00–18:00</b>Emergency</span><span class="c " style="--i:2"><b>8:00–16:00</b>Emergency</span><span class="c off" style="--i:3">Time off</span><span class="c " style="--i:4"><b>8:00–16:00</b>Emergency</span></div><div class="gr"><span class="who"><i>JR</i><span>Dr. Ross<small>MD</small></span></span><span class="c " style="--i:5"><b>8:00–16:00</b>Cardiology</span><span class="c warn" style="--i:6"><b>14:00–22:00</b>North Hosp.</span><span class="c " style="--i:7"><b>8:00–16:00</b>Cardiology</span><span class="c " style="--i:8"><b>8:00–16:00</b>Cardiology</span><span class="c e"></span></div><div class="gr"><span class="who"><i>AK</i><span>A. Khan<small>RN</small></span></span><span class="c night" style="--i:10"><b>22:00–6:00</b>Overnight</span><span class="c e"></span><span class="c " style="--i:12"><b>9:00–17:00</b>Radiology</span><span class="c " style="--i:13"><b>9:00–17:00</b>Radiology</span><span class="c " style="--i:14"><b>9:00–17:00</b>Radiology</span></div><div class="gr"><span class="who"><i>LP</i><span>L. Patel<small>RN</small></span></span><span class="c " style="--i:15"><b>7:00–15:00</b>Emergency</span><span class="c " style="--i:16"><b>7:00–15:00</b>Emergency</span><span class="c e"></span><span class="c " style="--i:18"><b>7:00–15:00</b>Emergency</span><span class="c " style="--i:19"><b>7:00–15:00</b>Emergency</span></div><div class="gr"><span class="who"><i>MC</i><span>M. Chen<small>PA</small></span></span><span class="c e"></span><span class="c " style="--i:21"><b>12:00–20:00</b>Emergency</span><span class="c " style="--i:22"><b>12:00–20:00</b>Emergency</span><span class="c e"></span><span class="c " style="--i:24"><b>12:00–20:00</b>Emergency</span></div><div class="scan" id="scan"></div></div>
+<style>
+.avg{position:relative;margin-top:clamp(34px,4vw,54px);display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0;align-items:end}
+.avd{position:relative;border-radius:22px;overflow:hidden;background:#0f2523;box-shadow:0 0 0 1px rgba(115,237,218,.18),0 40px 100px rgba(0,0,0,.5),0 0 80px rgba(45,212,191,.12)}
+.avd .wb{display:flex;align-items:center;gap:7px;padding:12px 16px;background:rgba(0,0,0,.25);border-bottom:1px solid rgba(255,255,255,.06)}
+.avd .wb b{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.18)}
+.avd .wb span{margin-left:12px;font-size:12.5px;color:rgba(255,255,255,.55);padding:4px 12px;border-radius:8px;background:rgba(255,255,255,.06)}
+.avsl{position:relative;aspect-ratio:969/1000;overflow:hidden}
+.avsl img,.avph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transform:scale(1.03);transition:opacity .9s ease,transform 6s ease}
+.avsl img.on,.avph img.on{opacity:1;transform:scale(1)}
+.avph{position:relative;width:250px;aspect-ratio:448/1014;margin-left:-90px;margin-bottom:-30px;border-radius:44px;overflow:hidden;background:#0b1a18;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 90px rgba(0,0,0,.6);z-index:2}
+.avcap{position:absolute;left:18px;bottom:18px;z-index:3;padding:9px 14px;border-radius:999px;background:rgba(5,20,18,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(115,237,218,.3);font-size:13.5px;font-weight:600;color:#d9fff6}
+.avtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.avtabs button{all:unset;cursor:pointer;padding:9px 15px;border-radius:999px;font-size:13.5px;color:var(--soft);border:1px solid var(--gl);background:var(--glass);transition:background .25s,color .25s,border-color .25s}
+.avtabs button:hover{color:var(--fg)}
+.avtabs button.on{background:#2dd4bf;color:#04211b;border-color:#2dd4bf;font-weight:600}
+.avtabs button:focus-visible{outline:2px solid #2dd4bf;outline-offset:2px}
+@media (max-width:760px){.avg{grid-template-columns:minmax(0,1fr) 30%}.avph{width:auto;margin-left:-14%;margin-bottom:-16px;border-radius:24px}.avcap{font-size:12px;left:12px;bottom:12px}}
+@media (prefers-reduced-motion:reduce){.avsl img,.avph img{transition:opacity .3s}}
+</style>
+<div class="avg rv" id="avg" aria-label="Screens from the Availio app">
+<div class="avd"><div class="wb"><b></b><b></b><b></b><span>availio.ca</span></div><div class="avsl" id="avsl"><img src="availio/conflicts.jpg" alt="Availio app: Conflict detection" loading="lazy" decoding="async" class="on"><img src="availio/publish.jpg" alt="Availio app: Publish · everyone updated" loading="lazy" decoding="async"><img src="availio/rotations.jpg" alt="Availio app: A full year of rotations" loading="lazy" decoding="async"><img src="availio/resident.jpg" alt="Availio app: Resident scheduling" loading="lazy" decoding="async"><img src="availio/sync.jpg" alt="Availio app: Desktop and mobile, in sync" loading="lazy" decoding="async"><span class="avcap" id="avcap">Conflict detection</span></div></div>
+<div class="avph" id="avph"><img src="availio/availability.jpg" alt="Availio phone app: Staff availability" loading="lazy" decoding="async" class="on"><img src="availio/timeoff.jpg" alt="Availio phone app: Time off requests" loading="lazy" decoding="async"></div>
 </div>
-<div class="rp"><h5>Conflicts<span id="ccount">Not checked</span></h5>
-<div class="ci" id="ci1"><small>Conflict</small><b>2 overlapping shifts</b><p>S. Martin · 8:00–16:00 and 10:00–18:00, same team</p><button type="button" id="fix1">Resolve</button></div>
-<div class="ci w" id="ci2"><small>Booked elsewhere</small><b>Dr. Ross is at North Hospital</b><p>Already scheduled Tue · Emergency</p><button type="button" id="fix2">Resolve</button></div>
-<div class="allgood" id="allg">Click a flagged shift to fix it</div>
-</div>
-</div>
-</div>
-<div class="sp" aria-hidden="true"><div class="in"><span class="isl2"></span><h6>My shifts</h6>
-<div class="ms mint"><i>TUE<b>2</b></i><span><b>8:00–16:00</b>Emergency</span></div>
-<div class="ms"><i>WED<b>3</b></i><span><b>8:00–16:00</b>Emergency</span></div>
-<div class="ms"><i>FRI<b>5</b></i><span><b>8:00–16:00</b>Emergency</span></div>
-<div class="pn" id="pn"><i data-lucide="circle-check" class="lic" style="width:12px;height:12px;color:#2dd4bf;margin-right:4px"></i>Tuesday updated. Overlap fixed.</div>
-</div></div>
-</div>
+<div class="avtabs rv" id="avtabs" role="tablist" aria-label="Availio screens"><button type="button" role="tab" aria-selected="true" data-k="0" class="on">Conflict detection</button><button type="button" role="tab" aria-selected="false" data-k="1">Publish</button><button type="button" role="tab" aria-selected="false" data-k="2">A full year of rotations</button><button type="button" role="tab" aria-selected="false" data-k="3">Resident scheduling</button><button type="button" role="tab" aria-selected="false" data-k="4">Desktop and mobile, in sync</button></div>
+<script>{
+const caps=['Conflict detection', 'Publish · everyone updated', 'A full year of rotations', 'Resident scheduling', 'Desktop and mobile, in sync'],im=[...document.querySelectorAll('#avsl img')],ph=[...document.querySelectorAll('#avph img')],tb=[...document.querySelectorAll('#avtabs button')],cap=document.getElementById('avcap');
+let k=0,p=0,t=null,vis=false;const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=i=>{k=(i+im.length)%im.length;im.forEach((e,j)=>e.classList.toggle('on',j===k));tb.forEach((b,j)=>{b.classList.toggle('on',j===k);b.setAttribute('aria-selected',j===k)});cap.textContent=caps[k]};
+const tick=()=>{go(k+1);p=1-p;ph.forEach((e,j)=>e.classList.toggle('on',j===p))};
+const play=()=>{clearInterval(t);if(!RM&&vis)t=setInterval(tick,3600)};
+tb.forEach(b=>b.addEventListener('click',()=>{go(+b.dataset.k);play()}));
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;play()}).observe(document.getElementById('avg'));
+}</script>
 <div class="avs">
 <a class="rv avlogo" href="https://availio.ca" aria-label="Availio"><span class="avt2">Availio<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#73edda" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span></a>
 <div class="soon rv"><span class="s"><i></i>Coming soon</span><h4>Availio Dine</h4></div>
@@ -691,22 +701,7 @@ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!on){on=true;pl
  size();seed();addEventListener('resize',()=>{size();seed()});new ResizeObserver(size).observe(sec);
  if(!RM){new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(frame)}).observe(sec);
 }}
-/* availio app */
-{const st=document.getElementById('stagea'),sc=document.getElementById('scan'),cc=document.getElementById('ccount'),cb=document.getElementById('cbadge'),bad=document.getElementById('badcell'),warn=st.querySelector('.c.warn'),i1=document.getElementById('ci1'),i2=document.getElementById('ci2'),ag=document.getElementById('allg'),pn=document.getElementById('pn');let ran=false;
- const ob=bad.innerHTML,ow=warn.innerHTML;
- const reset=()=>{[[bad,ob],[warn,ow]].forEach(([c,html])=>{c.classList.remove('fixed','flag');c.innerHTML=html});[i1,i2].forEach(ci=>{ci.classList.remove('done');ci.querySelector('small').textContent=ci===i1?'Conflict':'Booked elsewhere';ci.querySelector('button').textContent='Resolve'});cb.classList.remove('ok');cb.textContent='2';ag.textContent='Click a flagged shift to fix it';pn.classList.remove('show')};
- const check=()=>{if(i1.classList.contains('done')&&i2.classList.contains('done'))reset();sc.classList.remove('go');void sc.offsetWidth;sc.classList.add('go');cc.textContent='Checking…';
-  setTimeout(()=>{[[bad,i1],[warn,i2]].forEach(([c,ci],k)=>{if(!ci.classList.contains('done'))c.classList.add('flag');setTimeout(()=>ci.classList.add('show'),k*180)});
-   const left=[i1,i2].filter(ci=>!ci.classList.contains('done')).length;cc.textContent=left?left+' found':'All clear';cb.textContent=left;cb.classList.toggle('ok',!left);if(!left){cb.textContent='0';ag.textContent='Schedule ready to publish'}},1200)};
- const fix=(ci,cell,lbl)=>{if(ci.classList.contains('done'))return;ci.classList.add('done');ci.querySelector('small').textContent='Resolved';ci.querySelector('button').textContent='Fixed';cell.classList.remove('flag');cell.classList.add('fixed');
-  if(lbl)cell.innerHTML=lbl;const left=st.querySelectorAll('.ci.show:not(.done)').length;cc.textContent=left?left+' left':'All clear';cb.textContent=left;if(!left){cb.classList.add('ok');cb.textContent='0';ag.textContent='Schedule ready to publish'}
-  if(cell===bad)pn.classList.add('show')};
- document.getElementById('runck').addEventListener('click',check);
- document.getElementById('fix1').addEventListener('click',()=>fix(i1,bad,'<b>8:00–16:00</b>Emergency'));
- document.getElementById('fix2').addEventListener('click',()=>fix(i2,warn,'<b>8:00–16:00</b>Cardiology'));
- bad.addEventListener('click',()=>{if(bad.classList.contains('flag'))fix(i1,bad,'<b>8:00–16:00</b>Emergency')});
- warn.addEventListener('click',()=>{if(warn.classList.contains('flag'))fix(i2,warn,'<b>8:00–16:00</b>Cardiology')});
- new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();st.classList.add('in');if(!ran){ran=true;setTimeout(check,1800);setTimeout(()=>fix(i1,bad,'<b>8:00–16:00</b>Emergency'),5200)}}},{threshold:.25}).observe(st);}
+
 
 
 /* reveals */
