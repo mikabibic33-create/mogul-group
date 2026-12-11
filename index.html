@@ -475,45 +475,69 @@ background:radial-gradient(120% 70% at 20% 95%,#58f0c4 0,transparent 55%),radial
 @media (max-width:1000px){.app{grid-template-columns:minmax(0,1fr) 220px}.side{display:none}.sp{display:none}}
 @media (max-width:700px){.app{grid-template-columns:1fr}.rp{border-left:0;border-top:1px solid #e3efec}.allgood{display:none}.gh,.gr{grid-template-columns:44px repeat(5,minmax(0,1fr));gap:4px}.who span{display:none}.c{font-size:0;padding:5px;min-height:34px}.c b{font-size:8.5px}.seg{display:none}.url{padding:4px 14px}.avs{grid-template-columns:1fr;margin-top:30px}.mh{gap:6px}}
 @media (prefers-reduced-motion:reduce){.win,.sp,.c,.ci{transition:none}}
+
+/* real Availio look (dark teal app, colour-coded shifts) */
+#stagea .win{background:#1f3c39;color:#e8f6f3;box-shadow:0 0 0 1px rgba(115,237,218,.18),0 60px 140px rgba(0,0,0,.55),0 0 120px rgba(45,212,191,.15)}
+#stagea .wbar{background:#17302d;border-bottom:1px solid rgba(255,255,255,.06)}
+#stagea .url{background:rgba(255,255,255,.06);color:rgba(232,246,243,.6);border-color:rgba(255,255,255,.06)}
+#stagea .side{background:#1a3532;border-right:1px solid rgba(255,255,255,.06)}
+#stagea .ita{color:#e8f6f3}
+#stagea .ni{color:rgba(232,246,243,.65)}#stagea .ni.on{background:rgba(45,212,191,.16);color:#5eead4}
+#stagea .side .org{background:rgba(255,255,255,.05);color:rgba(232,246,243,.6)}#stagea .side .org b{color:#e8f6f3}
+#stagea .mh small,#stagea .gh span,#stagea .who small{color:rgba(232,246,243,.55)}#stagea .gh em{color:#e8f6f3}
+#stagea .seg{background:rgba(255,255,255,.06)}#stagea .seg span{color:rgba(232,246,243,.6)}#stagea .seg span.on{background:#2dd4bf;color:#06231d}
+#stagea .aib{background:rgba(45,212,191,.16);color:#5eead4}
+#stagea .run{background:#5eead4;color:#06231d}#stagea .run:hover{background:#99f6e4}
+#stagea .who i{background:rgba(45,212,191,.18);color:#5eead4}
+#stagea .c{border:0;color:rgba(255,255,255,.85);font-weight:500}#stagea .c b{color:#fff}
+#stagea .c.kp{background:#c026d3}#stagea .c.kr{background:#e11d48}#stagea .c.kb{background:#3b82f6}#stagea .c.kc{background:#0891b2}#stagea .c.kv{background:#7c3aed}
+#stagea .c.e{background:transparent;border:1px dashed rgba(255,255,255,.08)}
+#stagea .c.off{background:rgba(251,230,216,.14);color:#fbcfb4}
+#stagea .c.bad.flag,#stagea .c.warn.flag{box-shadow:0 0 0 3px #f43f5e,0 0 18px rgba(244,63,94,.6);color:#fff}
+#stagea .c.warn.flag{box-shadow:0 0 0 3px #facc15,0 0 18px rgba(250,204,21,.5)}
+#stagea .c.fixed{box-shadow:0 0 0 3px #2dd4bf,0 0 18px rgba(45,212,191,.5)!important;background:inherit!important;color:#fff!important}
+#stagea .c.kp.fixed{background:#c026d3!important}#stagea .c.kr.fixed{background:#e11d48!important}
+#stagea .rp{background:#1a3532;border-left:1px solid rgba(255,255,255,.06)}
+#stagea .rp h5 span,#stagea .ci p{color:rgba(232,246,243,.6)}
+#stagea .ci{border-color:rgba(255,255,255,.08);background:rgba(255,255,255,.04)}
+#stagea .ci small{color:#fb7185}#stagea .ci.w small{color:#facc15}
+#stagea .ci button{background:#5eead4;color:#06231d}
+#stagea .ci.done{border-color:rgba(45,212,191,.4);background:rgba(45,212,191,.08)}#stagea .ci.done small{color:#5eead4}#stagea .ci.done button{background:rgba(45,212,191,.18);color:#5eead4}
+#stagea .allgood{background:rgba(255,255,255,.05);color:rgba(232,246,243,.65)}
+#stagea .sp .in{background:#1f3c39;color:#e8f6f3}
+#stagea .ms{background:#3b82f6;border:0}#stagea .ms i,#stagea .ms span{color:rgba(255,255,255,.8)}#stagea .ms i b,#stagea .ms span b{color:#fff}
+#stagea .ms.mint{background:#c026d3}
+#stagea .pn{background:#0b1a18;border:1px solid rgba(45,212,191,.35)}
+
 </style>
 <section class="av" id="group"><canvas id="ecg" aria-hidden="true"></canvas>
 <div class="wrap">
 <h2 class="h2 rv">Our first venture: <span class="avx">Availio<svg class="avh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.6 6.7 4.6c2.2 0 3.7 1.2 5.3 3.2 1.6-2 3.1-3.2 5.3-3.2 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></span></h2>
 <p class="lead rv">AI scheduling for clinical staff.</p>
 <div class="cta2 rv"><a class="tl2" href="https://availio.ca">Visit availio.ca <i data-lucide="arrow-right" class="lic" style="width:16px;height:16px"></i></a></div>
-<style>
-.avg{position:relative;margin-top:clamp(34px,4vw,54px);display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0;align-items:end}
-.avd{position:relative;border-radius:22px;overflow:hidden;background:#0f2523;box-shadow:0 0 0 1px rgba(115,237,218,.18),0 40px 100px rgba(0,0,0,.5),0 0 80px rgba(45,212,191,.12)}
-.avd .wb{display:flex;align-items:center;gap:7px;padding:12px 16px;background:rgba(0,0,0,.25);border-bottom:1px solid rgba(255,255,255,.06)}
-.avd .wb b{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.18)}
-.avd .wb span{margin-left:12px;font-size:12.5px;color:rgba(255,255,255,.55);padding:4px 12px;border-radius:8px;background:rgba(255,255,255,.06)}
-.avsl{position:relative;aspect-ratio:969/1000;overflow:hidden}
-.avsl img,.avph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transform:scale(1.03);transition:opacity .9s ease,transform 6s ease}
-.avsl img.on,.avph img.on{opacity:1;transform:scale(1)}
-.avph{position:relative;width:250px;aspect-ratio:448/1014;margin-left:-90px;margin-bottom:-30px;border-radius:44px;overflow:hidden;background:#0b1a18;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 90px rgba(0,0,0,.6);z-index:2}
-.avcap{position:absolute;left:18px;bottom:18px;z-index:3;padding:9px 14px;border-radius:999px;background:rgba(5,20,18,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(115,237,218,.3);font-size:13.5px;font-weight:600;color:#d9fff6}
-.avtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.avtabs button{all:unset;cursor:pointer;padding:9px 15px;border-radius:999px;font-size:13.5px;color:var(--soft);border:1px solid var(--gl);background:var(--glass);transition:background .25s,color .25s,border-color .25s}
-.avtabs button:hover{color:var(--fg)}
-.avtabs button.on{background:#2dd4bf;color:#04211b;border-color:#2dd4bf;font-weight:600}
-.avtabs button:focus-visible{outline:2px solid #2dd4bf;outline-offset:2px}
-@media (max-width:760px){.avg{grid-template-columns:minmax(0,1fr) 30%}.avph{width:auto;margin-left:-14%;margin-bottom:-16px;border-radius:24px}.avcap{font-size:12px;left:12px;bottom:12px}}
-@media (prefers-reduced-motion:reduce){.avsl img,.avph img{transition:opacity .3s}}
-</style>
-<div class="avg rv" id="avg" aria-label="Screens from the Availio app">
-<div class="avd"><div class="wb"><b></b><b></b><b></b><span>availio.ca</span></div><div class="avsl" id="avsl"><img src="availio/conflicts.jpg" alt="Availio app: Conflict detection" loading="lazy" decoding="async" class="on"><img src="availio/publish.jpg" alt="Availio app: Publish · everyone updated" loading="lazy" decoding="async"><img src="availio/rotations.jpg" alt="Availio app: A full year of rotations" loading="lazy" decoding="async"><img src="availio/resident.jpg" alt="Availio app: Resident scheduling" loading="lazy" decoding="async"><img src="availio/sync.jpg" alt="Availio app: Desktop and mobile, in sync" loading="lazy" decoding="async"><span class="avcap" id="avcap">Conflict detection</span></div></div>
-<div class="avph" id="avph"><img src="availio/availability.jpg" alt="Availio phone app: Staff availability" loading="lazy" decoding="async" class="on"><img src="availio/timeoff.jpg" alt="Availio phone app: Time off requests" loading="lazy" decoding="async"></div>
+<div class="stagea" id="stagea">
+<div class="win" role="img" aria-label="The Availio app: a weekly Emergency department schedule, a conflict check that flags an overlapping shift, and a staff phone app">
+<div class="wbar"><b></b><b></b><b></b><span class="url">availio.ca</span></div>
+<div class="app">
+<aside class="side"><div class="brand"><span class="ita">Availio</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div><span class="ni on"><i data-lucide="calendar-days" class="lic" style="width:16px;height:16px"></i>Schedule</span><span class="ni"><i data-lucide="users" class="lic" style="width:16px;height:16px"></i>Staff</span><span class="ni"><i data-lucide="triangle-alert" class="lic" style="width:16px;height:16px"></i>Conflicts<em id=cbadge>2</em></span><span class="ni"><i data-lucide="list-checks" class="lic" style="width:16px;height:16px"></i>Tasks</span><span class="ni"><i data-lucide="clock" class="lic" style="width:16px;height:16px"></i>Time off</span><div class="org"><b>Riverside Clinic</b>4 departments · 86 staff</div></aside>
+<div class="main">
+<div class="mh"><h4>Family Medicine</h4><small>Oct 12 – 16, 2026</small><span class="aib">AI built</span><div class="seg"><span>Day</span><span class="on">Week</span><span>Month</span></div><button class="run" type="button" id="runck">Run conflict check</button></div>
+<div class="gridw"><div class="gh"><span>Staff</span><span>Mon<em>12</em></span><span>Tue<em>13</em></span><span>Wed<em>14</em></span><span>Thu<em>15</em></span><span>Fri<em>16</em></span></div><div class="gr"><span class="who"><i>ÉD</i><span>É. Dubois<small>Nurse</small></span></span><span class="c kp " style="--i:0"><b>8:00–16:00</b>Clinic</span><span class="c kp bad" style="--i:1" id=badcell><b>10:00–18:00</b>Clinic</span><span class="c kp " style="--i:2"><b>8:00–16:00</b>Clinic</span><span class="c off" style="--i:3">Time off</span><span class="c kp " style="--i:4"><b>9:00–17:00</b>Clinic</span></div><div class="gr"><span class="who"><i>AT</i><span>A. Tremblay<small>Nurse</small></span></span><span class="c kr " style="--i:5"><b>7:00–15:00</b>Walk-in</span><span class="c kr warn" style="--i:6"><b>14:00–22:00</b>Walk-in</span><span class="c kr " style="--i:7"><b>22:00–6:00</b>Walk-in</span><span class="c kr " style="--i:8"><b>7:00–15:00</b>Walk-in</span><span class="c e"></span></div><div class="gr"><span class="who"><i>CR</i><span>C. Roy<small>Resident</small></span></span><span class="c kb " style="--i:10"><b>8:00–16:00</b>ER</span><span class="c e"></span><span class="c kb " style="--i:12"><b>9:00–17:00</b>ER</span><span class="c kb " style="--i:13"><b>8:00–16:00</b>ER</span><span class="c kb " style="--i:14"><b>19:00–7:00</b>ER</span></div><div class="gr"><span class="who"><i>NG</i><span>N. Gagné<small>Doctor</small></span></span><span class="c e"></span><span class="c kc " style="--i:16"><b>7:00–15:00</b>Surgery</span><span class="c kc " style="--i:17"><b>8:00–16:00</b>Surgery</span><span class="c kc " style="--i:18"><b>8:00–16:00</b>Surgery</span><span class="c kc " style="--i:19"><b>8:00–16:00</b>Surgery</span></div><div class="gr"><span class="who"><i>SC</i><span>S. Côté<small>Admin</small></span></span><span class="c kv " style="--i:20"><b>8:30–16:15</b>Admin</span><span class="c kv " style="--i:21"><b>8:30–16:15</b>Admin</span><span class="c e"></span><span class="c kv " style="--i:23"><b>8:00–16:00</b>Admin</span><span class="c kv " style="--i:24"><b>8:00–12:00</b>Admin</span></div><div class="scan" id="scan"></div></div>
 </div>
-<div class="avtabs rv" id="avtabs" role="tablist" aria-label="Availio screens"><button type="button" role="tab" aria-selected="true" data-k="0" class="on">Conflict detection</button><button type="button" role="tab" aria-selected="false" data-k="1">Publish</button><button type="button" role="tab" aria-selected="false" data-k="2">A full year of rotations</button><button type="button" role="tab" aria-selected="false" data-k="3">Resident scheduling</button><button type="button" role="tab" aria-selected="false" data-k="4">Desktop and mobile, in sync</button></div>
-<script>{
-const caps=['Conflict detection', 'Publish · everyone updated', 'A full year of rotations', 'Resident scheduling', 'Desktop and mobile, in sync'],im=[...document.querySelectorAll('#avsl img')],ph=[...document.querySelectorAll('#avph img')],tb=[...document.querySelectorAll('#avtabs button')],cap=document.getElementById('avcap');
-let k=0,p=0,t=null,vis=false;const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const go=i=>{k=(i+im.length)%im.length;im.forEach((e,j)=>e.classList.toggle('on',j===k));tb.forEach((b,j)=>{b.classList.toggle('on',j===k);b.setAttribute('aria-selected',j===k)});cap.textContent=caps[k]};
-const tick=()=>{go(k+1);p=1-p;ph.forEach((e,j)=>e.classList.toggle('on',j===p))};
-const play=()=>{clearInterval(t);if(!RM&&vis)t=setInterval(tick,3600)};
-tb.forEach(b=>b.addEventListener('click',()=>{go(+b.dataset.k);play()}));
-new IntersectionObserver(es=>{vis=es[0].isIntersecting;play()}).observe(document.getElementById('avg'));
-}</script>
+<div class="rp"><h5>Conflicts<span id="ccount">Not checked</span></h5>
+<div class="ci" id="ci1"><small>Conflict</small><b>2 overlapping shifts</b><p>É. Dubois · 8:00–16:00 and 10:00–18:00, same day</p><button type="button" id="fix1">Resolve</button></div>
+<div class="ci w" id="ci2"><small>Booked elsewhere</small><b>A. Tremblay is double-booked</b><p>Tue evening overlaps a Walk-in shift</p><button type="button" id="fix2">Resolve</button></div>
+<div class="allgood" id="allg">Click a flagged shift to fix it</div>
+</div>
+</div>
+</div>
+<div class="sp" aria-hidden="true"><div class="in"><span class="isl2"></span><h6>My shifts</h6>
+<div class="ms mint"><i>TUE<b>13</b></i><span><b>8:00–16:00</b>Clinic</span></div>
+<div class="ms"><i>WED<b>14</b></i><span><b>8:00–16:00</b>Clinic</span></div>
+<div class="ms"><i>FRI<b>16</b></i><span><b>9:00–17:00</b>Clinic</span></div>
+<div class="pn" id="pn"><i data-lucide="circle-check" class="lic" style="width:12px;height:12px;color:#2dd4bf;margin-right:4px"></i>Tuesday updated. Overlap fixed.</div>
+</div></div>
+</div>
 <div class="avs">
 <a class="rv avlogo" href="https://availio.ca" aria-label="Availio"><span class="avt2">Availio<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#73edda" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span></a>
 <div class="soon rv"><span class="s"><i></i>Coming soon</span><h4>Availio Dine</h4></div>
@@ -701,7 +725,22 @@ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!on){on=true;pl
  size();seed();addEventListener('resize',()=>{size();seed()});new ResizeObserver(size).observe(sec);
  if(!RM){new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(frame)}).observe(sec);
 }}
-
+/* availio app */
+{const st=document.getElementById('stagea'),sc=document.getElementById('scan'),cc=document.getElementById('ccount'),cb=document.getElementById('cbadge'),bad=document.getElementById('badcell'),warn=st.querySelector('.c.warn'),i1=document.getElementById('ci1'),i2=document.getElementById('ci2'),ag=document.getElementById('allg'),pn=document.getElementById('pn');let ran=false;
+ const ob=bad.innerHTML,ow=warn.innerHTML;
+ const reset=()=>{[[bad,ob],[warn,ow]].forEach(([c,html])=>{c.classList.remove('fixed','flag');c.innerHTML=html});[i1,i2].forEach(ci=>{ci.classList.remove('done');ci.querySelector('small').textContent=ci===i1?'Conflict':'Booked elsewhere';ci.querySelector('button').textContent='Resolve'});cb.classList.remove('ok');cb.textContent='2';ag.textContent='Click a flagged shift to fix it';pn.classList.remove('show')};
+ const check=()=>{if(i1.classList.contains('done')&&i2.classList.contains('done'))reset();sc.classList.remove('go');void sc.offsetWidth;sc.classList.add('go');cc.textContent='Checking…';
+  setTimeout(()=>{[[bad,i1],[warn,i2]].forEach(([c,ci],k)=>{if(!ci.classList.contains('done'))c.classList.add('flag');setTimeout(()=>ci.classList.add('show'),k*180)});
+   const left=[i1,i2].filter(ci=>!ci.classList.contains('done')).length;cc.textContent=left?left+' found':'All clear';cb.textContent=left;cb.classList.toggle('ok',!left);if(!left){cb.textContent='0';ag.textContent='Schedule ready to publish'}},1200)};
+ const fix=(ci,cell,lbl)=>{if(ci.classList.contains('done'))return;ci.classList.add('done');ci.querySelector('small').textContent='Resolved';ci.querySelector('button').textContent='Fixed';cell.classList.remove('flag');cell.classList.add('fixed');
+  if(lbl)cell.innerHTML=lbl;const left=st.querySelectorAll('.ci.show:not(.done)').length;cc.textContent=left?left+' left':'All clear';cb.textContent=left;if(!left){cb.classList.add('ok');cb.textContent='0';ag.textContent='Schedule ready to publish'}
+  if(cell===bad)pn.classList.add('show')};
+ document.getElementById('runck').addEventListener('click',check);
+ document.getElementById('fix1').addEventListener('click',()=>fix(i1,bad,'<b>8:00–16:00</b>Clinic'));
+ document.getElementById('fix2').addEventListener('click',()=>fix(i2,warn,'<b>7:00–15:00</b>Walk-in'));
+ bad.addEventListener('click',()=>{if(bad.classList.contains('flag'))fix(i1,bad,'<b>8:00–16:00</b>Clinic')});
+ warn.addEventListener('click',()=>{if(warn.classList.contains('flag'))fix(i2,warn,'<b>7:00–15:00</b>Walk-in')});
+ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();st.classList.add('in');if(!ran){ran=true;setTimeout(check,1800);setTimeout(()=>fix(i1,bad,'<b>8:00–16:00</b>Clinic'),5200)}}},{threshold:.25}).observe(st);}
 
 
 /* reveals */
